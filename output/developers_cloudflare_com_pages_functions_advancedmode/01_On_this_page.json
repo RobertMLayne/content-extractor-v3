@@ -1,0 +1,7 @@
+{
+  "title": "On this page",
+  "url": "https://developers.cloudflare.com/pages/functions/advanced-mode",
+  "html": "<ul class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#_top\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Overview</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#set-up-a-function\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Set up a Function</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#migrate-from-workers\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Migrate from Workers</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#deploy-your-function\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Deploy your Function</span> </a> </li> </ul>",
+  "markdown": "* [Overview](#_top)\n* [Set up a Function](#set-up-a-function)\n* [Migrate from Workers](#migrate-from-workers)\n* [Deploy your Function](#deploy-your-function)",
+  "text": "Overview\nSet up a Function\nMigrate from Workers\nDeploy your Function"
+}

@@ -1,0 +1,28 @@
+On this page
+
+Overview
+KV namespaces
+Interact with your KV namespaces locally
+Durable Objects
+Interact with your Durable Object namespaces locally
+R2 buckets
+Interact with your R2 buckets locally
+D1 databases
+Interact with your D1 databases locally
+Vectorize indexes
+Use Vectorize index bindings
+Workers AI
+Use Workers AI bindings
+Interact with your Workers AI binding locally
+Service bindings
+Interact with your Service bindings locally
+Queue Producers
+Interact with your Queue Producer binding locally
+Hyperdrive configs
+Interact with your Hyperdrive binding locally
+Analytics Engine
+Interact with your Analytics Engine binding locally
+Environment variables
+Interact with your environment variables locally
+Secrets
+Local development with secrets

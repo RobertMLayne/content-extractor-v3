@@ -1,0 +1,7 @@
+{
+  "title": "On this page",
+  "url": "https://developers.cloudflare.com/pages/functions/module-support",
+  "html": "<ul class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#_top\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Overview</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#ecmascript-modules\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">ECMAScript Modules</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#webassembly-modules\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">WebAssembly Modules</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#text-modules\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Text Modules</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#binary-modules\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Binary Modules</span> </a> </li> </ul>",
+  "markdown": "* [Overview](#_top)\n* [ECMAScript Modules](#ecmascript-modules)\n* [WebAssembly Modules](#webassembly-modules)\n* [Text Modules](#text-modules)\n* [Binary Modules](#binary-modules)",
+  "text": "Overview\nECMAScript Modules\nWebAssembly Modules\nText Modules\nBinary Modules"
+}

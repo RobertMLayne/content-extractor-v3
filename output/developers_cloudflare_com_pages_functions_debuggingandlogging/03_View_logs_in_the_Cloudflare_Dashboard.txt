@@ -1,0 +1,3 @@
+View logs in the Cloudflare Dashboard
+=====================================
+

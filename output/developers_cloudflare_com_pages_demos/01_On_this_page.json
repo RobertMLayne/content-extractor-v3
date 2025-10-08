@@ -1,0 +1,7 @@
+{
+  "title": "On this page",
+  "url": "https://developers.cloudflare.com/pages/demos",
+  "html": "<ul class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#_top\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Overview</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#demos\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Demos</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#reference-architectures\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Reference architectures</span> </a> </li> </ul>",
+  "markdown": "* [Overview](#_top)\n* [Demos](#demos)\n* [Reference architectures](#reference-architectures)",
+  "text": "Overview\nDemos\nReference architectures"
+}

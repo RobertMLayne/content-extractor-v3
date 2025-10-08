@@ -1,0 +1,10 @@
+{
+  "title": "Pages Functions",
+  "url": "https://developers.cloudflare.com/pages",
+  "anchor": "pages-functions",
+  "html": "<div class=\"grid grid-cols-2 gap-x-12\"> <div> <p>Use Pages Functions to deploy server-side code to enable dynamic functionality without running a dedicated server.</p> </div> <div class=\"mt-0! self-center\"> <div class=\"sl-link-card astro-mf7fz2mj\"> <span class=\"sl-flex stack astro-mf7fz2mj\"> <a class=\"astro-mf7fz2mj\" href=\"/pages/functions/\"> <span class=\"title astro-mf7fz2mj\">Use Pages Functions</span> </a> </span> <svg aria-hidden=\"true\" class=\"icon rtl:flip astro-mf7fz2mj astro-c6vsoqas\" fill=\"currentColor\" height=\"16\" style=\"--sl-icon-size: 1.333em;\" viewbox=\"0 0 24 24\" width=\"16\"><path d=\"M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z\"></path></svg> </div> </div> </div>",
+  "markdown": "Use Pages Functions to deploy server-side code to enable dynamic functionality without running a dedicated server.\n\n[ Use Pages Functions ](</pages/functions/>)",
+  "text": "Use Pages Functions to deploy server-side code to enable dynamic functionality without running a dedicated server.\nUse Pages Functions",
+  "heading_level": 3,
+  "extracted": "2025-06-18T14:59:25"
+}

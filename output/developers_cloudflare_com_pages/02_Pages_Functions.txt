@@ -1,0 +1,5 @@
+Pages Functions
+===============
+
+Use Pages Functions to deploy server-side code to enable dynamic functionality without running a dedicated server.
+Use Pages Functions

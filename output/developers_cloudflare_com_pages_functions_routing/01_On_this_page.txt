@@ -1,0 +1,10 @@
+On this page
+
+Overview
+Dynamic routes
+Single path segments
+Multipath segments
+Functions invocation routes
+Create a _routes.json file
+Fail open / closed
+Limits

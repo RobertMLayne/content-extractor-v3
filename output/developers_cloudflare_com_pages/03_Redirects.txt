@@ -1,0 +1,11 @@
+Redirects
+=========
+
+Set up redirects for your Cloudflare Pages project.
+Use Redirects
+Workers
+Cloudflare Workers provides a serverless execution environment that allows you to create new applications or augment existing ones without configuring or maintaining infrastructure.
+R2
+Cloudflare R2 Storage allows developers to store large amounts of unstructured data without the costly egress bandwidth fees associated with typical cloud storage services.
+D1
+D1 is Cloudflare's native serverless database. Create a database by importing data or defining your tables and writing your queries within a Worker or through the API.

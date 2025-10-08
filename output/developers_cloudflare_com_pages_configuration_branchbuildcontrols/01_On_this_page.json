@@ -1,0 +1,7 @@
+{
+  "title": "On this page",
+  "url": "https://developers.cloudflare.com/pages/configuration/branch-build-controls",
+  "html": "<ul class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#_top\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Overview</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#production-branch-control\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Production branch control</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#preview-branch-control\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Preview branch control</span> </a> <ul class=\"astro-g2bywc46\" style=\"--depth: 1;\"> <li class=\"astro-g2bywc46\" style=\"--depth: 1;\"> <a class=\"astro-g2bywc46\" href=\"#custom-preview-branch-control\" style=\"--depth: 1;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 1;\">Custom preview branch control</span> </a> </li> </ul> </li> </ul>",
+  "markdown": "* [Overview](#_top)\n* [Production branch control](#production-branch-control)\n* [Preview branch control](#preview-branch-control) \n  + [Custom preview branch control](#custom-preview-branch-control)",
+  "text": "Overview\nProduction branch control\nPreview branch control\nCustom preview branch control"
+}

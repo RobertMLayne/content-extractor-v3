@@ -1,0 +1,2 @@
+Deploying a Workers function using the CLI
+

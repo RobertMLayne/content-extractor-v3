@@ -1,0 +1,6 @@
+On this page
+
+Overview
+Writing a Workers function
+Deploying a Workers function in the dashboard
+Deploying a Workers function using the CLI

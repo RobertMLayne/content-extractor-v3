@@ -1,0 +1,8 @@
+On this page
+
+Overview
+Add custom logs
+View logs with Wrangler
+View logs in the Cloudflare Dashboard
+Limits
+Sourcemaps

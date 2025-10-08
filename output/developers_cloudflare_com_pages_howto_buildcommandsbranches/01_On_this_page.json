@@ -1,0 +1,7 @@
+{
+  "title": "On this page",
+  "url": "https://developers.cloudflare.com/pages/how-to/build-commands-branches",
+  "html": "<ul class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#_top\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Overview</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#set-up\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Set up</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#publish-your-changes\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Publish your changes</span> </a> </li> </ul>",
+  "markdown": "* [Overview](#_top)\n* [Set up](#set-up)\n* [Publish your changes](#publish-your-changes)",
+  "text": "Overview\nSet up\nPublish your changes"
+}

@@ -1,0 +1,2 @@
+Redirecting *.pages.dev to a Custom Domain
+

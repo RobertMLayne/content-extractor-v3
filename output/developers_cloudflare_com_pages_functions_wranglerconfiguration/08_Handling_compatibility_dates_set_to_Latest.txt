@@ -1,0 +1,3 @@
+Handling compatibility dates set to "Latest"
+============================================
+

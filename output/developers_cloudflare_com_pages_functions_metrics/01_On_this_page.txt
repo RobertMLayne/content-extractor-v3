@@ -1,0 +1,9 @@
+On this page
+
+Overview
+Functions metrics
+Requests
+Invocation statuses
+CPU time per execution
+Duration per execution
+Metrics retention

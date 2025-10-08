@@ -1,0 +1,7 @@
+On this page
+
+Overview
+Configure Early Hints
+1. Configure your _headers file
+2. Automatic Link header generation
+Disable automatic Link header generation Automatic Link header

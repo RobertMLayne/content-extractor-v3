@@ -1,0 +1,3 @@
+Differences using a Wrangler configuration file for Pages Functions and Workers
+===============================================================================
+

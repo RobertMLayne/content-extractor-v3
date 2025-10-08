@@ -1,0 +1,16974 @@
+On this page
+
+Overview
+Features
+Related products
+More resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Cloudflare Pages
+
+
+
+---
+
+Features
+
+
+
+---
+
+Related products
+
+
+
+---
+
+More resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+How to use the API
+Get an API token
+Make requests
+Examples
+Triggering a new build every hour
+Deleting old deployments after a week
+Sharing project information
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+REST API
+
+
+
+---
+
+How to use the API
+
+
+
+---
+
+Examples
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Production branch control
+Preview branch control
+Custom preview branch control
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Branch deployment controls
+
+
+
+---
+
+Production branch control
+
+
+
+---
+
+Preview branch control
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+About build cache
+Requirements
+Package managers
+Frameworks
+Limits
+Enable build cache
+Clear build cache
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build caching
+
+
+
+---
+
+About build cache
+
+
+
+---
+
+Enable build cache
+
+
+
+---
+
+Clear build cache
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Build commands and directories
+Framework presets
+Environment variables
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build configuration
+
+
+
+---
+
+Build commands and directories
+
+
+
+---
+
+Framework presets
+
+
+
+---
+
+Environment variables
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Supported languages and tools
+Languages and runtime
+Tools
+Frameworks
+Advanced Settings
+Override default versions
+Skip dependency install
+v3 build system
+v2 to v3 Migration
+Limitations
+Build environment
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build image
+
+
+
+---
+
+Supported languages and tools
+
+
+
+---
+
+Advanced Settings
+
+
+
+---
+
+v3 build system
+
+
+
+---
+
+Build environment
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Configure paths
+Examples
+Example 1
+Example 2
+Example 3
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build watch paths
+
+
+
+---
+
+Configure paths
+
+
+
+---
+
+Examples
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Add a custom domain
+Add a custom apex domain
+Add a custom subdomain
+Delete a custom domain
+Disable access to *.pages.dev subdomain
+Caching
+Known issues
+CAA records
+Change DNS entry away from Pages and then back again
+Relevant resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Custom domains
+
+
+
+---
+
+Add a custom domain
+
+
+
+---
+
+Delete a custom domain
+
+
+
+---
+
+Disable access to*.pages.devsubdomain
+
+
+
+---
+
+Caching
+
+
+
+---
+
+Known issues
+
+
+
+---
+
+Relevant resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Check your build log
+Initializing build environment
+Cloning git repository
+Building application
+Deploying to Cloudflare's global network
+Differences between pages.dev and custom domains
+Domain stuck in verification
+Blocked HTTP validation
+Missing CAA records
+Zone holds
+Resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Debugging Pages
+
+
+
+---
+
+Check your build log
+
+
+
+---
+
+Differences betweenpages.devand custom domains
+
+
+
+---
+
+Domain stuck in verification
+
+
+
+---
+
+Resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Parameters needed
+Using your Deploy Hook
+Security Considerations
+Integrating Deploy Hooks with common CMS platforms
+Contentful
+Ghost
+Sanity
+WordPress
+Strapi
+Storyblok
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy Hooks
+
+
+
+---
+
+Parameters needed
+
+
+
+---
+
+Using your Deploy Hook
+
+
+
+---
+
+Security Considerations
+
+
+
+---
+
+Integrating Deploy Hooks with common CMS platforms
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Configure Early Hints
+1. Configure your _headers file
+2. Automatic Link header generation
+Disable automatic Link header generation Automatic Link header
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Early Hints
+
+
+
+---
+
+Configure Early Hints
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Supported Git providers
+Add a Git integration
+Manage a Git integration
+Disable automatic deployments
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Git integration
+
+
+
+---
+
+Supported Git providers
+
+
+
+---
+
+Add a Git integration
+
+
+
+---
+
+Manage a Git integration
+
+
+
+---
+
+Disable automatic deployments
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Custom branches
+Preview URLs
+Skipping a build via a commit message
+Check runs
+Manage access
+Organizational access
+Remove access
+Reinstall the Cloudflare GitHub app
+
+---
+
+Was this helpful?
+
+
+
+---
+
+GitHub integration
+
+
+
+---
+
+Features
+
+
+
+---
+
+Manage access
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Custom branches
+Skipping a specific build via a commit message
+Check runs and preview URLs
+Manage access
+Organizational access
+Remove access
+Reinstall the Cloudflare GitLab app
+
+---
+
+Was this helpful?
+
+
+
+---
+
+GitLab integration
+
+
+
+---
+
+Features
+
+
+
+---
+
+Manage access
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Project creation
+Deployments
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Troubleshooting builds
+
+
+
+---
+
+Project creation
+
+
+
+---
+
+Deployments
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Custom headers
+Attach a header
+Detach a header
+Match a path
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Custom headers
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up
+Builds
+Git integration
+GitHub check runs and GitLab commit statuses
+Monorepo management tools:
+Limitations
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Monorepos
+
+
+
+---
+
+Set up
+
+
+
+---
+
+Builds
+
+
+
+---
+
+Git integration
+
+
+
+---
+
+Monorepo management tools:
+
+
+
+---
+
+Limitations
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Customize preview deployments access
+Preview aliases
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Preview deployments
+
+
+
+---
+
+Customize preview deployments access
+
+
+
+---
+
+Preview aliases
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Structure
+Per line
+Per file
+Advanced redirects
+Redirects and header matching
+Splats
+Placeholders
+Proxying
+Surpass _redirects limits
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirects
+
+
+
+---
+
+Structure
+
+
+
+---
+
+Advanced redirects
+
+
+
+---
+
+Redirects and header matching
+
+
+
+---
+
+Surpass_redirectslimits
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Rollbacks
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Route matching
+Not Found behavior
+Single-page application (SPA) rendering
+Caching and performance
+Recommendations
+Behavior
+Asset retention
+Headers
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Serving Pages
+
+
+
+---
+
+Route matching
+
+
+
+---
+
+Not Found behavior
+
+
+
+---
+
+Single-page application (SPA) rendering
+
+
+
+---
+
+Caching and performance
+
+
+
+---
+
+Asset retention
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Demos
+Reference architectures
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Demos and architectures
+
+
+
+---
+
+Demos
+
+
+
+---
+
+Reference architectures
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Functions
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up a Function
+Migrate from Workers
+Deploy your Function
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Advanced mode
+
+
+
+---
+
+Set up a Function
+
+
+
+---
+
+Migrate from Workers
+
+
+
+---
+
+Deploy your Function
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Methods
+onRequests
+env.ASSETS.fetch()
+Types
+EventContext
+EnvWithFetch
+
+---
+
+Was this helpful?
+
+
+
+---
+
+API reference
+
+
+
+---
+
+Methods
+
+
+
+---
+
+Types
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+KV namespaces
+Interact with your KV namespaces locally
+Durable Objects
+Interact with your Durable Object namespaces locally
+R2 buckets
+Interact with your R2 buckets locally
+D1 databases
+Interact with your D1 databases locally
+Vectorize indexes
+Use Vectorize index bindings
+Workers AI
+Use Workers AI bindings
+Interact with your Workers AI binding locally
+Service bindings
+Interact with your Service bindings locally
+Queue Producers
+Interact with your Queue Producer binding locally
+Hyperdrive configs
+Interact with your Hyperdrive binding locally
+Analytics Engine
+Interact with your Analytics Engine binding locally
+Environment variables
+Interact with your environment variables locally
+Secrets
+Local development with secrets
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Bindings
+
+
+
+---
+
+KV namespaces
+
+
+
+---
+
+Durable Objects
+
+
+
+---
+
+R2 buckets
+
+
+
+---
+
+D1 databases
+
+
+
+---
+
+Vectorize indexes
+
+
+
+---
+
+Workers AI
+
+
+
+---
+
+Service bindings
+
+
+
+---
+
+Queue Producers
+
+
+
+---
+
+Hyperdrive configs
+
+
+
+---
+
+Analytics Engine
+
+
+
+---
+
+Environment variables
+
+
+
+---
+
+Secrets
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Add custom logs
+View logs with Wrangler
+View logs in the Cloudflare Dashboard
+Limits
+Sourcemaps
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Debugging and logging
+
+
+
+---
+
+Add custom logs
+
+
+
+---
+
+View logs with Wrangler
+
+
+
+---
+
+View logs in the Cloudflare Dashboard
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Sourcemaps
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Prerequisites
+Create a Function
+Runtime features
+Deploy your Function
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Get started
+
+
+
+---
+
+Prerequisites
+
+
+
+---
+
+Create a Function
+
+
+
+---
+
+Deploy your Function
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Install Wrangler
+Run your Pages project locally
+HTTPS support
+Attach bindings to local development
+Additional Wrangler configuration
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Local development
+
+
+
+---
+
+Install Wrangler
+
+
+
+---
+
+Run your Pages project locally
+
+
+
+---
+
+Attach bindings to local development
+
+
+
+---
+
+Additional Wrangler configuration
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Functions metrics
+Requests
+Invocation statuses
+CPU time per execution
+Duration per execution
+Metrics retention
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Metrics
+
+
+
+---
+
+Functions metrics
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Add middleware
+Chain middleware
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Middleware
+
+
+
+---
+
+Add middleware
+
+
+
+---
+
+Chain middleware
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+ECMAScript Modules
+WebAssembly Modules
+Text Modules
+Binary Modules
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Module support
+
+
+
+---
+
+ECMAScript Modules
+
+
+
+---
+
+WebAssembly Modules
+
+
+
+---
+
+Text Modules
+
+
+
+---
+
+Binary Modules
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Paid Plans
+Static asset requests
+Free Plan
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Pricing
+
+
+
+---
+
+Paid Plans
+
+
+
+---
+
+Free Plan
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Dynamic routes
+Single path segments
+Multipath segments
+Functions invocation routes
+Create a _routes.json file
+Fail open / closed
+Limits
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Routing
+
+
+
+---
+
+Dynamic routes
+
+
+
+---
+
+Functions invocation routes
+
+
+
+---
+
+Fail open / closed
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Background
+Enable Smart Placement (beta)
+Enable Smart Placement via the dashboard
+Give feedback on Smart Placement
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Smart Placement
+
+
+
+---
+
+Background
+
+
+
+---
+
+Enable Smart Placement (beta)
+
+
+
+---
+
+Give feedback on Smart Placement
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Source Maps
+Stack traces
+Limits
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Source maps and stack traces
+
+
+
+---
+
+Source Maps
+
+
+
+---
+
+Stack traces
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+TypeScript
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Example Wrangler file
+Requirements
+V2 build system
+Wrangler
+Migrate from dashboard configuration
+Projects with existing Wrangler file
+Projects without existing Wrangler file
+Handling compatibility dates set to "Latest"
+Differences using a Wrangler configuration file for Pages Functions and Workers
+Configure environments
+Local development
+Production and preview deployments
+Environment-specific overrides
+Inheritable keys
+Non-inheritable keys
+Limits
+Bindings
+D1 databases
+Durable Objects
+Environment variables
+Hyperdrive
+KV namespaces
+Queues Producers
+R2 buckets
+Vectorize indexes
+Service bindings
+Analytics Engine Datasets
+Workers AI
+Local development settings
+Source of truth
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Configuration
+
+
+
+---
+
+Example Wrangler file
+
+
+
+---
+
+Requirements
+
+
+
+---
+
+Migrate from dashboard configuration
+
+
+
+---
+
+Differences using a Wrangler configuration file for Pages Functions and Workers
+
+
+
+---
+
+Configure environments
+
+
+
+---
+
+Inheritable keys
+
+
+
+---
+
+Non-inheritable keys
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Bindings
+
+
+
+---
+
+Local development settings
+
+
+
+---
+
+Source of truth
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Writing a Workers function
+Deploying a Workers function in the dashboard
+Deploying a Workers function using the CLI
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add custom HTTP headers
+
+
+
+---
+
+Writing a Workers function
+
+
+
+---
+
+Deploying a Workers function in the dashboard
+
+
+
+---
+
+Deploying a Workers function using the CLI
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up
+Publish your changes
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Set build commands per branch
+
+Last reviewed:
+almost 3 years ago
+
+---
+
+Set up
+
+
+
+---
+
+Publish your changes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a custom domain to a branch
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Overview
+Prerequisites
+Setup
+Export your WordPress site
+Deploy your WordPress site with Pages
+Limitations
+Conclusion
+
+---
+
+Tags
+
+WordPress
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy a static WordPress site
+
+Last reviewed:
+about 2 years ago
+
+---
+
+Overview
+
+
+
+---
+
+Prerequisites
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Limitations
+
+
+
+---
+
+Conclusion
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Enable
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Zaraz
+
+
+
+---
+
+Enable
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Registry Access Token
+Private modules on the npm registry
+Custom registry endpoints
+Managing multiple environments
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Install private packages
+
+
+
+---
+
+Registry Access Token
+
+
+
+---
+
+Private modules on the npm registry
+
+
+
+---
+
+Custom registry endpoints
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Installing Cloudflare Tunnel
+Run a local service
+Start a Cloudflare Tunnel
+Next Steps
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Preview Local Projects with Cloudflare Tunnel
+
+
+
+---
+
+Installing Cloudflare Tunnel
+
+
+
+---
+
+Run a local service
+
+
+
+---
+
+Start a Cloudflare Tunnel
+
+
+
+---
+
+Next Steps
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Setup
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirecting *.pages.dev to a Custom Domain
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Deploy with Wrangler
+Get credentials from Cloudflare
+Generate an API Token
+Get project account ID
+Use GitHub Actions
+Add Cloudflare credentials to GitHub secrets
+Set up a workflow
+Using CircleCI for CI/CD
+Add Cloudflare credentials to CircleCI
+Set up a workflow
+Travis CI for CI/CD
+Add Cloudflare credentials to TravisCI
+Setup
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Use Direct Upload with continuous integration
+
+
+
+---
+
+Deploy with Wrangler
+
+
+
+---
+
+Get credentials from Cloudflare
+
+
+
+---
+
+Use GitHub Actions
+
+
+
+---
+
+Using CircleCI for CI/CD
+
+
+
+---
+
+Travis CI for CI/CD
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Overview
+Set up your Pages Function
+Add middleware logic
+Set up conditional logic
+Deploy to Cloudflare Pages
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Use Pages Functions for A/B testing
+
+
+
+---
+
+Overview
+
+
+
+---
+
+Set up your Pages Function
+
+
+
+---
+
+Add middleware logic
+
+
+
+---
+
+Set up conditional logic
+
+
+
+---
+
+Deploy to Cloudflare Pages
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Enable on Pages project
+View metrics
+Troubleshooting
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Web Analytics
+
+
+
+---
+
+Enable on Pages project
+
+
+
+---
+
+View metrics
+
+
+
+---
+
+Troubleshooting
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Setup
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirecting www to domain apex
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+2025-04-18
+2025-02-26
+2024-12-19
+2024-10-24
+2023-09-13
+2023-08-23
+2023-08-01
+2023-07-11
+2023-07-10
+2023-05-19
+2023-05-17
+2023-05-16
+2023-03-23
+2023-03-20
+2023-02-14
+2023-01-05
+2022-12-15
+2022-12-01
+2022-11-19
+2022-11-17
+2022-11-15
+2022-11-03
+2022-10-05
+2022-09-12
+2022-09-08
+2022-08-25
+2022-08-08
+2022-07-05
+2022-06-13
+2022-06-08
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Changelog
+
+
+
+---
+
+2025-04-18
+
+
+
+---
+
+2025-02-26
+
+
+
+---
+
+2024-12-19
+
+
+
+---
+
+2024-10-24
+
+
+
+---
+
+2023-09-13
+
+
+
+---
+
+2023-08-23
+
+
+
+---
+
+2023-08-01
+
+
+
+---
+
+2023-07-11
+
+
+
+---
+
+2023-07-10
+
+
+
+---
+
+2023-05-19
+
+
+
+---
+
+2023-05-17
+
+
+
+---
+
+2023-05-16
+
+
+
+---
+
+2023-03-23
+
+
+
+---
+
+2023-03-20
+
+
+
+---
+
+2023-02-14
+
+
+
+---
+
+2023-01-05
+
+
+
+---
+
+2022-12-15
+
+
+
+---
+
+2022-12-01
+
+
+
+---
+
+2022-11-19
+
+
+
+---
+
+2022-11-17
+
+
+
+---
+
+2022-11-15
+
+
+
+---
+
+2022-11-03
+
+
+
+---
+
+2022-10-05
+
+
+
+---
+
+2022-09-12
+
+
+
+---
+
+2022-09-08
+
+
+
+---
+
+2022-08-25
+
+
+
+---
+
+2022-08-08
+
+
+
+---
+
+2022-07-05
+
+
+
+---
+
+2022-06-13
+
+
+
+---
+
+2022-06-08
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Builds and deployment
+Git configuration
+Build configuration
+Custom Domains
+Pages Functions
+Enable Access on your *.pages.dev domain
+Delete a project with a high number of deployments
+Use Pages as Origin in Cloudflare Load Balancer
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Known issues
+
+
+
+---
+
+Builds and deployment
+
+
+
+---
+
+Git configuration
+
+
+
+---
+
+Build configuration
+
+
+
+---
+
+Custom Domains
+
+
+
+---
+
+Pages Functions
+
+
+
+---
+
+Enable Access on your*.pages.devdomain
+
+
+
+---
+
+Delete a project with a high number of deployments
+
+
+
+---
+
+Use Pages as Origin in Cloudflare Load Balancer
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Builds
+Custom domains
+Files
+File size
+Headers
+Preview deployments
+Redirects
+Users
+Projects
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Builds
+
+
+
+---
+
+Custom domains
+
+
+
+---
+
+Files
+
+
+
+---
+
+File size
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Preview deployments
+
+
+
+---
+
+Redirects
+
+
+
+---
+
+Users
+
+
+
+---
+
+Projects
+
+
+
+---
+
+Footnotes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Docs
+Videos
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Tutorials
+
+
+
+---
+
+Docs
+
+
+
+---
+
+Videos
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Choose a storage product
+SQL database options
+Session storage
+Product overviews
+Workers KV
+R2
+Durable Objects
+D1
+Queues
+Hyperdrive
+Pipelines
+Analytics Engine
+Vectorize
+SQL in Durable Objects vs D1
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Choose a data or storage product
+
+
+
+---
+
+Choose a storage product
+
+
+
+---
+
+SQL database options
+
+
+
+---
+
+Product overviews
+
+
+
+---
+
+Pipelines
+
+
+
+---
+
+SQL in Durable Objects vs D1
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Migration
+Frameworks
+Project configuration
+Variables, secrets and bindings
+Wrangler commands
+Builds
+Preview environment
+Headers and redirects
+pages.dev
+Custom domains
+Rollout
+Migrate your project using an AI coding assistant
+Compatibility matrix
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Migrate from Pages to Workers
+
+
+
+---
+
+Migration
+
+
+
+---
+
+Migrate your project using an AI coding assistant
+
+
+
+---
+
+Compatibility matrix
+
+
+
+---
+
+Footnotes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Related products
+More resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Cloudflare Pages
+
+
+
+---
+
+Features
+
+
+
+---
+
+Related products
+
+
+
+---
+
+More resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+How to use the API
+Get an API token
+Make requests
+Examples
+Triggering a new build every hour
+Deleting old deployments after a week
+Sharing project information
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+REST API
+
+
+
+---
+
+How to use the API
+
+
+
+---
+
+Examples
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Production branch control
+Preview branch control
+Custom preview branch control
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Branch deployment controls
+
+
+
+---
+
+Production branch control
+
+
+
+---
+
+Preview branch control
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+About build cache
+Requirements
+Package managers
+Frameworks
+Limits
+Enable build cache
+Clear build cache
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build caching
+
+
+
+---
+
+About build cache
+
+
+
+---
+
+Enable build cache
+
+
+
+---
+
+Clear build cache
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Build commands and directories
+Framework presets
+Environment variables
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build configuration
+
+
+
+---
+
+Build commands and directories
+
+
+
+---
+
+Framework presets
+
+
+
+---
+
+Environment variables
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Supported languages and tools
+Languages and runtime
+Tools
+Frameworks
+Advanced Settings
+Override default versions
+Skip dependency install
+v3 build system
+v2 to v3 Migration
+Limitations
+Build environment
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build image
+
+
+
+---
+
+Supported languages and tools
+
+
+
+---
+
+Advanced Settings
+
+
+
+---
+
+v3 build system
+
+
+
+---
+
+Build environment
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Configure paths
+Examples
+Example 1
+Example 2
+Example 3
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build watch paths
+
+
+
+---
+
+Configure paths
+
+
+
+---
+
+Examples
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Add a custom domain
+Add a custom apex domain
+Add a custom subdomain
+Delete a custom domain
+Disable access to *.pages.dev subdomain
+Caching
+Known issues
+CAA records
+Change DNS entry away from Pages and then back again
+Relevant resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Custom domains
+
+
+
+---
+
+Add a custom domain
+
+
+
+---
+
+Delete a custom domain
+
+
+
+---
+
+Disable access to*.pages.devsubdomain
+
+
+
+---
+
+Caching
+
+
+
+---
+
+Known issues
+
+
+
+---
+
+Relevant resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Check your build log
+Initializing build environment
+Cloning git repository
+Building application
+Deploying to Cloudflare's global network
+Differences between pages.dev and custom domains
+Domain stuck in verification
+Blocked HTTP validation
+Missing CAA records
+Zone holds
+Resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Debugging Pages
+
+
+
+---
+
+Check your build log
+
+
+
+---
+
+Differences betweenpages.devand custom domains
+
+
+
+---
+
+Domain stuck in verification
+
+
+
+---
+
+Resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Parameters needed
+Using your Deploy Hook
+Security Considerations
+Integrating Deploy Hooks with common CMS platforms
+Contentful
+Ghost
+Sanity
+WordPress
+Strapi
+Storyblok
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy Hooks
+
+
+
+---
+
+Parameters needed
+
+
+
+---
+
+Using your Deploy Hook
+
+
+
+---
+
+Security Considerations
+
+
+
+---
+
+Integrating Deploy Hooks with common CMS platforms
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Configure Early Hints
+1. Configure your _headers file
+2. Automatic Link header generation
+Disable automatic Link header generation Automatic Link header
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Early Hints
+
+
+
+---
+
+Configure Early Hints
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Supported Git providers
+Add a Git integration
+Manage a Git integration
+Disable automatic deployments
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Git integration
+
+
+
+---
+
+Supported Git providers
+
+
+
+---
+
+Add a Git integration
+
+
+
+---
+
+Manage a Git integration
+
+
+
+---
+
+Disable automatic deployments
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Custom branches
+Preview URLs
+Skipping a build via a commit message
+Check runs
+Manage access
+Organizational access
+Remove access
+Reinstall the Cloudflare GitHub app
+
+---
+
+Was this helpful?
+
+
+
+---
+
+GitHub integration
+
+
+
+---
+
+Features
+
+
+
+---
+
+Manage access
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Custom branches
+Skipping a specific build via a commit message
+Check runs and preview URLs
+Manage access
+Organizational access
+Remove access
+Reinstall the Cloudflare GitLab app
+
+---
+
+Was this helpful?
+
+
+
+---
+
+GitLab integration
+
+
+
+---
+
+Features
+
+
+
+---
+
+Manage access
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Project creation
+Deployments
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Troubleshooting builds
+
+
+
+---
+
+Project creation
+
+
+
+---
+
+Deployments
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Custom headers
+Attach a header
+Detach a header
+Match a path
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Custom headers
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up
+Builds
+Git integration
+GitHub check runs and GitLab commit statuses
+Monorepo management tools:
+Limitations
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Monorepos
+
+
+
+---
+
+Set up
+
+
+
+---
+
+Builds
+
+
+
+---
+
+Git integration
+
+
+
+---
+
+Monorepo management tools:
+
+
+
+---
+
+Limitations
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Customize preview deployments access
+Preview aliases
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Preview deployments
+
+
+
+---
+
+Customize preview deployments access
+
+
+
+---
+
+Preview aliases
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Structure
+Per line
+Per file
+Advanced redirects
+Redirects and header matching
+Splats
+Placeholders
+Proxying
+Surpass _redirects limits
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirects
+
+
+
+---
+
+Structure
+
+
+
+---
+
+Advanced redirects
+
+
+
+---
+
+Redirects and header matching
+
+
+
+---
+
+Surpass_redirectslimits
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Rollbacks
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Route matching
+Not Found behavior
+Single-page application (SPA) rendering
+Caching and performance
+Recommendations
+Behavior
+Asset retention
+Headers
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Serving Pages
+
+
+
+---
+
+Route matching
+
+
+
+---
+
+Not Found behavior
+
+
+
+---
+
+Single-page application (SPA) rendering
+
+
+
+---
+
+Caching and performance
+
+
+
+---
+
+Asset retention
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Demos
+Reference architectures
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Demos and architectures
+
+
+
+---
+
+Demos
+
+
+
+---
+
+Reference architectures
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Functions
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up a Function
+Migrate from Workers
+Deploy your Function
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Advanced mode
+
+
+
+---
+
+Set up a Function
+
+
+
+---
+
+Migrate from Workers
+
+
+
+---
+
+Deploy your Function
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Methods
+onRequests
+env.ASSETS.fetch()
+Types
+EventContext
+EnvWithFetch
+
+---
+
+Was this helpful?
+
+
+
+---
+
+API reference
+
+
+
+---
+
+Methods
+
+
+
+---
+
+Types
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+KV namespaces
+Interact with your KV namespaces locally
+Durable Objects
+Interact with your Durable Object namespaces locally
+R2 buckets
+Interact with your R2 buckets locally
+D1 databases
+Interact with your D1 databases locally
+Vectorize indexes
+Use Vectorize index bindings
+Workers AI
+Use Workers AI bindings
+Interact with your Workers AI binding locally
+Service bindings
+Interact with your Service bindings locally
+Queue Producers
+Interact with your Queue Producer binding locally
+Hyperdrive configs
+Interact with your Hyperdrive binding locally
+Analytics Engine
+Interact with your Analytics Engine binding locally
+Environment variables
+Interact with your environment variables locally
+Secrets
+Local development with secrets
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Bindings
+
+
+
+---
+
+KV namespaces
+
+
+
+---
+
+Durable Objects
+
+
+
+---
+
+R2 buckets
+
+
+
+---
+
+D1 databases
+
+
+
+---
+
+Vectorize indexes
+
+
+
+---
+
+Workers AI
+
+
+
+---
+
+Service bindings
+
+
+
+---
+
+Queue Producers
+
+
+
+---
+
+Hyperdrive configs
+
+
+
+---
+
+Analytics Engine
+
+
+
+---
+
+Environment variables
+
+
+
+---
+
+Secrets
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Add custom logs
+View logs with Wrangler
+View logs in the Cloudflare Dashboard
+Limits
+Sourcemaps
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Debugging and logging
+
+
+
+---
+
+Add custom logs
+
+
+
+---
+
+View logs with Wrangler
+
+
+
+---
+
+View logs in the Cloudflare Dashboard
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Sourcemaps
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Prerequisites
+Create a Function
+Runtime features
+Deploy your Function
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Get started
+
+
+
+---
+
+Prerequisites
+
+
+
+---
+
+Create a Function
+
+
+
+---
+
+Deploy your Function
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Install Wrangler
+Run your Pages project locally
+HTTPS support
+Attach bindings to local development
+Additional Wrangler configuration
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Local development
+
+
+
+---
+
+Install Wrangler
+
+
+
+---
+
+Run your Pages project locally
+
+
+
+---
+
+Attach bindings to local development
+
+
+
+---
+
+Additional Wrangler configuration
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Functions metrics
+Requests
+Invocation statuses
+CPU time per execution
+Duration per execution
+Metrics retention
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Metrics
+
+
+
+---
+
+Functions metrics
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Add middleware
+Chain middleware
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Middleware
+
+
+
+---
+
+Add middleware
+
+
+
+---
+
+Chain middleware
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+ECMAScript Modules
+WebAssembly Modules
+Text Modules
+Binary Modules
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Module support
+
+
+
+---
+
+ECMAScript Modules
+
+
+
+---
+
+WebAssembly Modules
+
+
+
+---
+
+Text Modules
+
+
+
+---
+
+Binary Modules
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Paid Plans
+Static asset requests
+Free Plan
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Pricing
+
+
+
+---
+
+Paid Plans
+
+
+
+---
+
+Free Plan
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Dynamic routes
+Single path segments
+Multipath segments
+Functions invocation routes
+Create a _routes.json file
+Fail open / closed
+Limits
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Routing
+
+
+
+---
+
+Dynamic routes
+
+
+
+---
+
+Functions invocation routes
+
+
+
+---
+
+Fail open / closed
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Background
+Enable Smart Placement (beta)
+Enable Smart Placement via the dashboard
+Give feedback on Smart Placement
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Smart Placement
+
+
+
+---
+
+Background
+
+
+
+---
+
+Enable Smart Placement (beta)
+
+
+
+---
+
+Give feedback on Smart Placement
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Source Maps
+Stack traces
+Limits
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Source maps and stack traces
+
+
+
+---
+
+Source Maps
+
+
+
+---
+
+Stack traces
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+TypeScript
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Example Wrangler file
+Requirements
+V2 build system
+Wrangler
+Migrate from dashboard configuration
+Projects with existing Wrangler file
+Projects without existing Wrangler file
+Handling compatibility dates set to "Latest"
+Differences using a Wrangler configuration file for Pages Functions and Workers
+Configure environments
+Local development
+Production and preview deployments
+Environment-specific overrides
+Inheritable keys
+Non-inheritable keys
+Limits
+Bindings
+D1 databases
+Durable Objects
+Environment variables
+Hyperdrive
+KV namespaces
+Queues Producers
+R2 buckets
+Vectorize indexes
+Service bindings
+Analytics Engine Datasets
+Workers AI
+Local development settings
+Source of truth
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Configuration
+
+
+
+---
+
+Example Wrangler file
+
+
+
+---
+
+Requirements
+
+
+
+---
+
+Migrate from dashboard configuration
+
+
+
+---
+
+Differences using a Wrangler configuration file for Pages Functions and Workers
+
+
+
+---
+
+Configure environments
+
+
+
+---
+
+Inheritable keys
+
+
+
+---
+
+Non-inheritable keys
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Bindings
+
+
+
+---
+
+Local development settings
+
+
+
+---
+
+Source of truth
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Writing a Workers function
+Deploying a Workers function in the dashboard
+Deploying a Workers function using the CLI
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add custom HTTP headers
+
+
+
+---
+
+Writing a Workers function
+
+
+
+---
+
+Deploying a Workers function in the dashboard
+
+
+
+---
+
+Deploying a Workers function using the CLI
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up
+Publish your changes
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Set build commands per branch
+
+Last reviewed:
+almost 3 years ago
+
+---
+
+Set up
+
+
+
+---
+
+Publish your changes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a custom domain to a branch
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Overview
+Prerequisites
+Setup
+Export your WordPress site
+Deploy your WordPress site with Pages
+Limitations
+Conclusion
+
+---
+
+Tags
+
+WordPress
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy a static WordPress site
+
+Last reviewed:
+about 2 years ago
+
+---
+
+Overview
+
+
+
+---
+
+Prerequisites
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Limitations
+
+
+
+---
+
+Conclusion
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Enable
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Zaraz
+
+
+
+---
+
+Enable
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Registry Access Token
+Private modules on the npm registry
+Custom registry endpoints
+Managing multiple environments
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Install private packages
+
+
+
+---
+
+Registry Access Token
+
+
+
+---
+
+Private modules on the npm registry
+
+
+
+---
+
+Custom registry endpoints
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Installing Cloudflare Tunnel
+Run a local service
+Start a Cloudflare Tunnel
+Next Steps
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Preview Local Projects with Cloudflare Tunnel
+
+
+
+---
+
+Installing Cloudflare Tunnel
+
+
+
+---
+
+Run a local service
+
+
+
+---
+
+Start a Cloudflare Tunnel
+
+
+
+---
+
+Next Steps
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Setup
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirecting *.pages.dev to a Custom Domain
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Deploy with Wrangler
+Get credentials from Cloudflare
+Generate an API Token
+Get project account ID
+Use GitHub Actions
+Add Cloudflare credentials to GitHub secrets
+Set up a workflow
+Using CircleCI for CI/CD
+Add Cloudflare credentials to CircleCI
+Set up a workflow
+Travis CI for CI/CD
+Add Cloudflare credentials to TravisCI
+Setup
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Use Direct Upload with continuous integration
+
+
+
+---
+
+Deploy with Wrangler
+
+
+
+---
+
+Get credentials from Cloudflare
+
+
+
+---
+
+Use GitHub Actions
+
+
+
+---
+
+Using CircleCI for CI/CD
+
+
+
+---
+
+Travis CI for CI/CD
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Overview
+Set up your Pages Function
+Add middleware logic
+Set up conditional logic
+Deploy to Cloudflare Pages
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Use Pages Functions for A/B testing
+
+
+
+---
+
+Overview
+
+
+
+---
+
+Set up your Pages Function
+
+
+
+---
+
+Add middleware logic
+
+
+
+---
+
+Set up conditional logic
+
+
+
+---
+
+Deploy to Cloudflare Pages
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Enable on Pages project
+View metrics
+Troubleshooting
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Web Analytics
+
+
+
+---
+
+Enable on Pages project
+
+
+
+---
+
+View metrics
+
+
+
+---
+
+Troubleshooting
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Setup
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirecting www to domain apex
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+2025-04-18
+2025-02-26
+2024-12-19
+2024-10-24
+2023-09-13
+2023-08-23
+2023-08-01
+2023-07-11
+2023-07-10
+2023-05-19
+2023-05-17
+2023-05-16
+2023-03-23
+2023-03-20
+2023-02-14
+2023-01-05
+2022-12-15
+2022-12-01
+2022-11-19
+2022-11-17
+2022-11-15
+2022-11-03
+2022-10-05
+2022-09-12
+2022-09-08
+2022-08-25
+2022-08-08
+2022-07-05
+2022-06-13
+2022-06-08
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Changelog
+
+
+
+---
+
+2025-04-18
+
+
+
+---
+
+2025-02-26
+
+
+
+---
+
+2024-12-19
+
+
+
+---
+
+2024-10-24
+
+
+
+---
+
+2023-09-13
+
+
+
+---
+
+2023-08-23
+
+
+
+---
+
+2023-08-01
+
+
+
+---
+
+2023-07-11
+
+
+
+---
+
+2023-07-10
+
+
+
+---
+
+2023-05-19
+
+
+
+---
+
+2023-05-17
+
+
+
+---
+
+2023-05-16
+
+
+
+---
+
+2023-03-23
+
+
+
+---
+
+2023-03-20
+
+
+
+---
+
+2023-02-14
+
+
+
+---
+
+2023-01-05
+
+
+
+---
+
+2022-12-15
+
+
+
+---
+
+2022-12-01
+
+
+
+---
+
+2022-11-19
+
+
+
+---
+
+2022-11-17
+
+
+
+---
+
+2022-11-15
+
+
+
+---
+
+2022-11-03
+
+
+
+---
+
+2022-10-05
+
+
+
+---
+
+2022-09-12
+
+
+
+---
+
+2022-09-08
+
+
+
+---
+
+2022-08-25
+
+
+
+---
+
+2022-08-08
+
+
+
+---
+
+2022-07-05
+
+
+
+---
+
+2022-06-13
+
+
+
+---
+
+2022-06-08
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Builds and deployment
+Git configuration
+Build configuration
+Custom Domains
+Pages Functions
+Enable Access on your *.pages.dev domain
+Delete a project with a high number of deployments
+Use Pages as Origin in Cloudflare Load Balancer
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Known issues
+
+
+
+---
+
+Builds and deployment
+
+
+
+---
+
+Git configuration
+
+
+
+---
+
+Build configuration
+
+
+
+---
+
+Custom Domains
+
+
+
+---
+
+Pages Functions
+
+
+
+---
+
+Enable Access on your*.pages.devdomain
+
+
+
+---
+
+Delete a project with a high number of deployments
+
+
+
+---
+
+Use Pages as Origin in Cloudflare Load Balancer
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Builds
+Custom domains
+Files
+File size
+Headers
+Preview deployments
+Redirects
+Users
+Projects
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Builds
+
+
+
+---
+
+Custom domains
+
+
+
+---
+
+Files
+
+
+
+---
+
+File size
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Preview deployments
+
+
+
+---
+
+Redirects
+
+
+
+---
+
+Users
+
+
+
+---
+
+Projects
+
+
+
+---
+
+Footnotes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Docs
+Videos
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Tutorials
+
+
+
+---
+
+Docs
+
+
+
+---
+
+Videos
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Choose a storage product
+SQL database options
+Session storage
+Product overviews
+Workers KV
+R2
+Durable Objects
+D1
+Queues
+Hyperdrive
+Pipelines
+Analytics Engine
+Vectorize
+SQL in Durable Objects vs D1
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Choose a data or storage product
+
+
+
+---
+
+Choose a storage product
+
+
+
+---
+
+SQL database options
+
+
+
+---
+
+Product overviews
+
+
+
+---
+
+Pipelines
+
+
+
+---
+
+SQL in Durable Objects vs D1
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Migration
+Frameworks
+Project configuration
+Variables, secrets and bindings
+Wrangler commands
+Builds
+Preview environment
+Headers and redirects
+pages.dev
+Custom domains
+Rollout
+Migrate your project using an AI coding assistant
+Compatibility matrix
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Migrate from Pages to Workers
+
+
+
+---
+
+Migration
+
+
+
+---
+
+Migrate your project using an AI coding assistant
+
+
+
+---
+
+Compatibility matrix
+
+
+
+---
+
+Footnotes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Features
+========
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Related products
+More resources
+
+---
+
+Pages Functions
+===============
+
+Use Pages Functions to deploy server-side code to enable dynamic functionality without running a dedicated server.
+Use Pages Functions
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Cloudflare Pages
+
+
+
+---
+
+Redirects
+=========
+
+Set up redirects for your Cloudflare Pages project.
+Use Redirects
+Workers
+Cloudflare Workers provides a serverless execution environment that allows you to create new applications or augment existing ones without configuring or maintaining infrastructure.
+R2
+Cloudflare R2 Storage allows developers to store large amounts of unstructured data without the costly egress bandwidth fees associated with typical cloud storage services.
+D1
+D1 is Cloudflare's native serverless database. Create a database by importing data or defining your tables and writing your queries within a Worker or through the API.
+
+---
+
+Features
+
+
+
+---
+
+Related products
+
+
+
+---
+
+More resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+How to use the API
+==================
+
+
+
+---
+
+On this page
+
+Overview
+How to use the API
+Get an API token
+Make requests
+Examples
+Triggering a new build every hour
+Deleting old deployments after a week
+Sharing project information
+Related resources
+
+---
+
+Get an API token
+================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Make requests
+=============
+
+
+
+---
+
+REST API
+
+
+
+---
+
+Examples
+========
+
+
+
+---
+
+How to use the API
+
+
+
+---
+
+Examples
+
+
+
+---
+
+Triggering a new build every hour
+=================================
+
+
+
+---
+
+Deleting old deployments after a week
+=====================================
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Sharing project information
+===========================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Production branch control
+Preview branch control
+Custom preview branch control
+
+---
+
+Production branch control
+=========================
+
+
+
+---
+
+Preview branch control
+======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Branch deployment controls
+
+
+
+---
+
+Custom preview branch control
+=============================
+
+
+
+---
+
+Production branch control
+
+
+
+---
+
+Preview branch control
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+About build cache
+=================
+
+
+
+---
+
+On this page
+
+Overview
+About build cache
+Requirements
+Package managers
+Frameworks
+Limits
+Enable build cache
+Clear build cache
+
+---
+
+Requirements
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build caching
+
+
+
+---
+
+Package managers
+================
+
+
+
+---
+
+About build cache
+
+
+
+---
+
+Frameworks
+==========
+
+
+
+---
+
+Enable build cache
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Clear build cache
+
+
+
+---
+
+Enable build cache
+==================
+
+
+
+---
+
+Clear build cache
+=================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build commands and directories
+==============================
+
+
+
+---
+
+On this page
+
+Overview
+Build commands and directories
+Framework presets
+Environment variables
+
+---
+
+Framework presets
+=================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build configuration
+
+
+
+---
+
+Environment variables
+=====================
+
+
+
+---
+
+Build commands and directories
+
+
+
+---
+
+Framework presets
+
+
+
+---
+
+Environment variables
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Languages and runtime
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Supported languages and tools
+Languages and runtime
+Tools
+Frameworks
+Advanced Settings
+Override default versions
+Skip dependency install
+v3 build system
+v2 to v3 Migration
+Limitations
+Build environment
+
+---
+
+Frameworks
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Advanced Settings
+=================
+
+
+
+---
+
+Build image
+
+
+
+---
+
+Override default versions
+=========================
+
+
+
+---
+
+Supported languages and tools
+
+
+
+---
+
+Advanced Settings
+
+
+
+---
+
+Skip dependency install
+=======================
+
+
+
+---
+
+v3 build system
+===============
+
+
+
+---
+
+Build environment
+
+
+
+---
+
+v2 to v3 Migration
+==================
+
+
+
+---
+
+Limitations
+===========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build environment
+=================
+
+
+
+---
+
+Configure paths
+===============
+
+
+
+---
+
+On this page
+
+Overview
+Configure paths
+Examples
+Example 1
+Example 2
+Example 3
+
+---
+
+Examples
+========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build watch paths
+
+
+
+---
+
+Example 1
+=========
+
+
+
+---
+
+Configure paths
+
+
+
+---
+
+Example 2
+=========
+
+
+
+---
+
+Example 3
+=========
+
+
+
+---
+
+Examples
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a custom domain
+===================
+
+
+
+---
+
+On this page
+
+Overview
+Add a custom domain
+Add a custom apex domain
+Add a custom subdomain
+Delete a custom domain
+Disable access to *.pages.dev subdomain
+Caching
+Known issues
+CAA records
+Change DNS entry away from Pages and then back again
+Relevant resources
+
+---
+
+Add a custom apex domain
+========================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a custom subdomain
+======================
+
+
+
+---
+
+Custom domains
+
+
+
+---
+
+Add a custom domain
+
+
+
+---
+
+Delete a custom domain
+======================
+
+
+
+---
+
+Delete a custom domain
+
+
+
+---
+
+Disable access to*.pages.devsubdomain
+=====================================
+
+
+
+---
+
+Caching
+=======
+
+
+
+---
+
+Disable access to*.pages.devsubdomain
+
+
+
+---
+
+Caching
+
+
+
+---
+
+Known issues
+============
+
+
+
+---
+
+CAA records
+===========
+
+
+
+---
+
+Known issues
+
+
+
+---
+
+Change DNS entry away from Pages and then back again
+====================================================
+
+
+
+---
+
+Relevant resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Check your build log
+====================
+
+
+
+---
+
+On this page
+
+Overview
+Check your build log
+Initializing build environment
+Cloning git repository
+Building application
+Deploying to Cloudflare's global network
+Differences between pages.dev and custom domains
+Domain stuck in verification
+Blocked HTTP validation
+Missing CAA records
+Zone holds
+Resources
+
+---
+
+Initializing build environment
+==============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Cloning git repository
+======================
+
+
+
+---
+
+Debugging Pages
+
+
+
+---
+
+Building application
+====================
+
+
+
+---
+
+Check your build log
+
+
+
+---
+
+Deploying to Cloudflare's global network
+========================================
+
+
+
+---
+
+Differences betweenpages.devand custom domains
+
+
+
+---
+
+Differences betweenpages.devand custom domains
+==============================================
+
+
+
+---
+
+Domain stuck in verification
+
+
+
+---
+
+Domain stuck in verification
+============================
+
+
+
+---
+
+Resources
+
+
+
+---
+
+Blocked HTTP validation
+=======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Missing CAA records
+===================
+
+
+
+---
+
+Zone holds
+==========
+
+
+
+---
+
+On this page
+
+Overview
+Parameters needed
+Using your Deploy Hook
+Security Considerations
+Integrating Deploy Hooks with common CMS platforms
+Contentful
+Ghost
+Sanity
+WordPress
+Strapi
+Storyblok
+
+---
+
+Parameters needed
+=================
+
+
+
+---
+
+Using your Deploy Hook
+======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy Hooks
+
+
+
+---
+
+Security Considerations
+=======================
+
+
+
+---
+
+Integrating Deploy Hooks with common CMS platforms
+==================================================
+
+
+
+---
+
+Parameters needed
+
+
+
+---
+
+Contentful
+==========
+
+
+
+---
+
+Using your Deploy Hook
+
+
+
+---
+
+Ghost
+=====
+
+
+
+---
+
+Security Considerations
+
+
+
+---
+
+Integrating Deploy Hooks with common CMS platforms
+
+
+
+---
+
+Sanity
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+WordPress
+=========
+
+
+
+---
+
+Strapi
+======
+
+
+
+---
+
+Storyblok
+=========
+
+
+
+---
+
+Configure Early Hints
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Configure Early Hints
+1. Configure your _headers file
+2. Automatic Link header generation
+Disable automatic Link header generation Automatic Link header
+
+---
+
+1. Configure your_headersfile
+=============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+2. AutomaticLinkheader generation
+=================================
+
+
+
+---
+
+Early Hints
+
+
+
+---
+
+Configure Early Hints
+
+
+
+---
+
+Disable automaticLinkheader generation AutomaticLinkheader
+==========================================================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a Git integration
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Supported Git providers
+Add a Git integration
+Manage a Git integration
+Disable automatic deployments
+
+---
+
+Manage a Git integration
+========================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Disable automatic deployments
+=============================
+
+
+
+---
+
+Git integration
+
+
+
+---
+
+Supported Git providers
+
+
+
+---
+
+Add a Git integration
+
+
+
+---
+
+Manage a Git integration
+
+
+
+---
+
+Disable automatic deployments
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Features
+========
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Custom branches
+Preview URLs
+Skipping a build via a commit message
+Check runs
+Manage access
+Organizational access
+Remove access
+Reinstall the Cloudflare GitHub app
+
+---
+
+Custom branches
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+GitHub integration
+
+
+
+---
+
+Preview URLs
+============
+
+
+
+---
+
+Features
+
+
+
+---
+
+Skipping a build via a commit message
+=====================================
+
+
+
+---
+
+Check runs
+==========
+
+
+
+---
+
+Manage access
+
+
+
+---
+
+Manage access
+=============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Organizational access
+=====================
+
+
+
+---
+
+Remove access
+=============
+
+
+
+---
+
+Features
+========
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Custom branches
+Skipping a specific build via a commit message
+Check runs and preview URLs
+Manage access
+Organizational access
+Remove access
+Reinstall the Cloudflare GitLab app
+
+---
+
+Custom branches
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+GitLab integration
+
+
+
+---
+
+Skipping a specific build via a commit message
+==============================================
+
+
+
+---
+
+Check runs and preview URLs
+===========================
+
+
+
+---
+
+Features
+
+
+
+---
+
+Manage access
+=============
+
+
+
+---
+
+Organizational access
+=====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Remove access
+=============
+
+
+
+---
+
+Reinstall the Cloudflare GitLab app
+===================================
+
+
+
+---
+
+On this page
+
+Overview
+Project creation
+Deployments
+
+---
+
+Project creation
+================
+
+
+
+---
+
+Deployments
+===========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Troubleshooting builds
+
+
+
+---
+
+Project creation
+
+
+
+---
+
+Deployments
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Custom headers
+==============
+
+
+
+---
+
+On this page
+
+Overview
+Custom headers
+Attach a header
+Detach a header
+Match a path
+
+---
+
+Attach a header
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Detach a header
+===============
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Custom headers
+
+
+
+---
+
+Match a path
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up
+Builds
+Git integration
+GitHub check runs and GitLab commit statuses
+Monorepo management tools:
+Limitations
+
+---
+
+Set up
+======
+
+
+
+---
+
+Builds
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Git integration
+===============
+
+
+
+---
+
+Monorepos
+
+
+
+---
+
+Limitations
+===========
+
+
+
+---
+
+Set up
+
+
+
+---
+
+Builds
+
+
+
+---
+
+Git integration
+
+
+
+---
+
+Monorepo management tools:
+
+
+
+---
+
+Limitations
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Customize preview deployments access
+====================================
+
+
+
+---
+
+On this page
+
+Overview
+Customize preview deployments access
+Preview aliases
+
+---
+
+Preview aliases
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Preview deployments
+
+
+
+---
+
+Customize preview deployments access
+
+
+
+---
+
+Preview aliases
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Structure
+Per line
+Per file
+Advanced redirects
+Redirects and header matching
+Splats
+Placeholders
+Proxying
+Surpass _redirects limits
+Related resources
+
+---
+
+Structure
+=========
+
+
+
+---
+
+Per line
+========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Per file
+========
+
+
+
+---
+
+Redirects
+
+
+
+---
+
+Advanced redirects
+==================
+
+
+
+---
+
+Structure
+
+
+
+---
+
+Advanced redirects
+
+
+
+---
+
+Redirects and header matching
+=============================
+
+
+
+---
+
+Redirects and header matching
+
+
+
+---
+
+Splats
+======
+
+
+
+---
+
+Placeholders
+============
+
+
+
+---
+
+Surpass_redirectslimits
+
+
+
+---
+
+Proxying
+========
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Surpass_redirectslimits
+=======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Rollbacks
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Route matching
+Not Found behavior
+Single-page application (SPA) rendering
+Caching and performance
+Recommendations
+Behavior
+Asset retention
+Headers
+
+---
+
+Route matching
+==============
+
+
+
+---
+
+Not Found behavior
+==================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Serving Pages
+
+
+
+---
+
+Single-page application (SPA) rendering
+=======================================
+
+
+
+---
+
+Caching and performance
+=======================
+
+
+
+---
+
+Route matching
+
+
+
+---
+
+Not Found behavior
+
+
+
+---
+
+Recommendations
+===============
+
+
+
+---
+
+Behavior
+========
+
+
+
+---
+
+Single-page application (SPA) rendering
+
+
+
+---
+
+Asset retention
+===============
+
+
+
+---
+
+Caching and performance
+
+
+
+---
+
+Asset retention
+
+
+
+---
+
+Headers
+=======
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Demos
+=====
+
+
+
+---
+
+On this page
+
+Overview
+Demos
+Reference architectures
+
+---
+
+Reference architectures
+=======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Demos and architectures
+
+
+
+---
+
+Demos
+
+
+
+---
+
+Reference architectures
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Functions
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up a Function
+Migrate from Workers
+Deploy your Function
+
+---
+
+Set up a Function
+=================
+
+
+
+---
+
+Migrate from Workers
+====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Advanced mode
+
+
+
+---
+
+Deploy your Function
+====================
+
+
+
+---
+
+Set up a Function
+
+
+
+---
+
+Migrate from Workers
+
+
+
+---
+
+Deploy your Function
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Methods
+=======
+
+
+
+---
+
+On this page
+
+Overview
+Methods
+onRequests
+env.ASSETS.fetch()
+Types
+EventContext
+EnvWithFetch
+
+---
+
+onRequests
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+API reference
+
+
+
+---
+
+env.ASSETS.fetch()
+==================
+
+
+
+---
+
+Methods
+
+
+
+---
+
+Types
+=====
+
+
+
+---
+
+EventContext
+============
+
+
+
+---
+
+Types
+
+
+
+---
+
+EnvWithFetch
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+KV namespaces
+=============
+
+
+
+---
+
+On this page
+
+Overview
+KV namespaces
+Interact with your KV namespaces locally
+Durable Objects
+Interact with your Durable Object namespaces locally
+R2 buckets
+Interact with your R2 buckets locally
+D1 databases
+Interact with your D1 databases locally
+Vectorize indexes
+Use Vectorize index bindings
+Workers AI
+Use Workers AI bindings
+Interact with your Workers AI binding locally
+Service bindings
+Interact with your Service bindings locally
+Queue Producers
+Interact with your Queue Producer binding locally
+Hyperdrive configs
+Interact with your Hyperdrive binding locally
+Analytics Engine
+Interact with your Analytics Engine binding locally
+Environment variables
+Interact with your environment variables locally
+Secrets
+Local development with secrets
+
+---
+
+Interact with your KV namespaces locally
+========================================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Bindings
+
+
+
+---
+
+Durable Objects
+===============
+
+
+
+---
+
+Interact with your Durable Object namespaces locally
+====================================================
+
+
+
+---
+
+KV namespaces
+
+
+
+---
+
+Durable Objects
+
+
+
+---
+
+R2 buckets
+==========
+
+
+
+---
+
+Interact with your R2 buckets locally
+=====================================
+
+
+
+---
+
+R2 buckets
+
+
+
+---
+
+D1 databases
+============
+
+
+
+---
+
+Interact with your D1 databases locally
+=======================================
+
+
+
+---
+
+Vectorize indexes
+
+
+
+---
+
+Vectorize indexes
+=================
+
+
+
+---
+
+Workers AI
+
+
+
+---
+
+Service bindings
+
+
+
+---
+
+Use Vectorize index bindings
+============================
+
+
+
+---
+
+Queue Producers
+
+
+
+---
+
+Workers AI
+==========
+
+
+
+---
+
+Hyperdrive configs
+
+
+
+---
+
+Use Workers AI bindings
+=======================
+
+
+
+---
+
+Analytics Engine
+
+
+
+---
+
+Interact with your Workers AI binding locally
+=============================================
+
+
+
+---
+
+Environment variables
+
+
+
+---
+
+Service bindings
+================
+
+
+
+---
+
+Interact with your Service bindings locally
+===========================================
+
+
+
+---
+
+Secrets
+
+
+
+---
+
+Queue Producers
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Interact with your Queue Producer binding locally
+=================================================
+
+
+
+---
+
+Hyperdrive configs
+==================
+
+
+
+---
+
+Interact with your Hyperdrive binding locally
+=============================================
+
+
+
+---
+
+Analytics Engine
+================
+
+
+
+---
+
+Interact with your Analytics Engine binding locally
+===================================================
+
+
+
+---
+
+Environment variables
+=====================
+
+
+
+---
+
+Interact with your environment variables locally
+================================================
+
+
+
+---
+
+Secrets
+=======
+
+
+
+---
+
+Local development with secrets
+==============================
+
+
+
+---
+
+Add custom logs
+===============
+
+
+
+---
+
+On this page
+
+Overview
+Add custom logs
+View logs with Wrangler
+View logs in the Cloudflare Dashboard
+Limits
+Sourcemaps
+
+---
+
+View logs with Wrangler
+=======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Debugging and logging
+
+
+
+---
+
+View logs in the Cloudflare Dashboard
+=====================================
+
+
+
+---
+
+Add custom logs
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Sourcemaps
+==========
+
+
+
+---
+
+View logs with Wrangler
+
+
+
+---
+
+View logs in the Cloudflare Dashboard
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Sourcemaps
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Prerequisites
+Create a Function
+Runtime features
+Deploy your Function
+Related resources
+
+---
+
+Prerequisites
+=============
+
+
+
+---
+
+Create a Function
+=================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Get started
+
+
+
+---
+
+Runtime features
+================
+
+
+
+---
+
+Deploy your Function
+====================
+
+
+
+---
+
+Prerequisites
+
+
+
+---
+
+Create a Function
+
+
+
+---
+
+Deploy your Function
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Install Wrangler
+================
+
+
+
+---
+
+On this page
+
+Overview
+Install Wrangler
+Run your Pages project locally
+HTTPS support
+Attach bindings to local development
+Additional Wrangler configuration
+
+---
+
+Run your Pages project locally
+==============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Attach bindings to local development
+====================================
+
+
+
+---
+
+Local development
+
+
+
+---
+
+Additional Wrangler configuration
+=================================
+
+
+
+---
+
+Install Wrangler
+
+
+
+---
+
+Run your Pages project locally
+
+
+
+---
+
+Attach bindings to local development
+
+
+
+---
+
+Additional Wrangler configuration
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Functions metrics
+=================
+
+
+
+---
+
+On this page
+
+Overview
+Functions metrics
+Requests
+Invocation statuses
+CPU time per execution
+Duration per execution
+Metrics retention
+
+---
+
+Requests
+========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Invocation statuses
+===================
+
+
+
+---
+
+Metrics
+
+
+
+---
+
+CPU time per execution
+======================
+
+
+
+---
+
+Functions metrics
+
+
+
+---
+
+Duration per execution
+======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Metrics retention
+=================
+
+
+
+---
+
+Add middleware
+==============
+
+
+
+---
+
+On this page
+
+Overview
+Add middleware
+Chain middleware
+
+---
+
+Chain middleware
+================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Middleware
+
+
+
+---
+
+Add middleware
+
+
+
+---
+
+Chain middleware
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+ECMAScript Modules
+==================
+
+
+
+---
+
+On this page
+
+Overview
+ECMAScript Modules
+WebAssembly Modules
+Text Modules
+Binary Modules
+
+---
+
+Was this helpful?
+
+
+
+---
+
+WebAssembly Modules
+===================
+
+
+
+---
+
+Module support
+
+
+
+---
+
+Text Modules
+============
+
+
+
+---
+
+Binary Modules
+==============
+
+
+
+---
+
+ECMAScript Modules
+
+
+
+---
+
+WebAssembly Modules
+
+
+
+---
+
+Text Modules
+
+
+
+---
+
+Binary Modules
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Paid Plans
+Static asset requests
+Free Plan
+
+---
+
+Paid Plans
+==========
+
+
+
+---
+
+Static asset requests
+=====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Free Plan
+=========
+
+
+
+---
+
+Pricing
+
+
+
+---
+
+Paid Plans
+
+
+
+---
+
+Free Plan
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Dynamic routes
+==============
+
+
+
+---
+
+On this page
+
+Overview
+Dynamic routes
+Single path segments
+Multipath segments
+Functions invocation routes
+Create a _routes.json file
+Fail open / closed
+Limits
+
+---
+
+Single path segments
+====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Multipath segments
+==================
+
+
+
+---
+
+Routing
+
+
+
+---
+
+Dynamic routes
+
+
+
+---
+
+Functions invocation routes
+===========================
+
+
+
+---
+
+Create a_routes.jsonfile
+========================
+
+
+
+---
+
+Functions invocation routes
+
+
+
+---
+
+Fail open / closed
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Background
+==========
+
+
+
+---
+
+On this page
+
+Overview
+Background
+Enable Smart Placement (beta)
+Enable Smart Placement via the dashboard
+Give feedback on Smart Placement
+
+---
+
+Enable Smart Placement (beta)
+=============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Smart Placement via the dashboard
+========================================
+
+
+
+---
+
+Smart Placement
+
+
+
+---
+
+Background
+
+
+
+---
+
+Give feedback on Smart Placement
+================================
+
+
+
+---
+
+Enable Smart Placement (beta)
+
+
+
+---
+
+Give feedback on Smart Placement
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Source Maps
+Stack traces
+Limits
+Related resources
+
+---
+
+Source Maps
+===========
+
+
+
+---
+
+Stack traces
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Source maps and stack traces
+
+
+
+---
+
+Source Maps
+
+
+
+---
+
+Stack traces
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+TypeScript
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Example Wrangler file
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Example Wrangler file
+Requirements
+V2 build system
+Wrangler
+Migrate from dashboard configuration
+Projects with existing Wrangler file
+Projects without existing Wrangler file
+Handling compatibility dates set to "Latest"
+Differences using a Wrangler configuration file for Pages Functions and Workers
+Configure environments
+Local development
+Production and preview deployments
+Environment-specific overrides
+Inheritable keys
+Non-inheritable keys
+Limits
+Bindings
+D1 databases
+Durable Objects
+Environment variables
+Hyperdrive
+KV namespaces
+Queues Producers
+R2 buckets
+Vectorize indexes
+Service bindings
+Analytics Engine Datasets
+Workers AI
+Local development settings
+Source of truth
+
+---
+
+Requirements
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Configuration
+
+
+
+---
+
+V2 build system
+===============
+
+
+
+---
+
+Example Wrangler file
+
+
+
+---
+
+Wrangler
+========
+
+
+
+---
+
+Migrate from dashboard configuration
+====================================
+
+
+
+---
+
+Requirements
+
+
+
+---
+
+Migrate from dashboard configuration
+
+
+
+---
+
+Projects with existing Wrangler file
+====================================
+
+
+
+---
+
+Differences using a Wrangler configuration file for Pages Functions and Workers
+
+
+
+---
+
+Projects without existing Wrangler file
+=======================================
+
+
+
+---
+
+Configure environments
+
+
+
+---
+
+Handling compatibility dates set to "Latest"
+============================================
+
+
+
+---
+
+Differences using a Wrangler configuration file for Pages Functions and Workers
+===============================================================================
+
+
+
+---
+
+Inheritable keys
+
+
+
+---
+
+Configure environments
+======================
+
+
+
+---
+
+Non-inheritable keys
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Local development
+=================
+
+
+
+---
+
+Bindings
+
+
+
+---
+
+Production and preview deployments
+==================================
+
+
+
+---
+
+Environment-specific overrides
+==============================
+
+
+
+---
+
+Local development settings
+
+
+
+---
+
+Inheritable keys
+================
+
+
+
+---
+
+Source of truth
+
+
+
+---
+
+Non-inheritable keys
+====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Bindings
+========
+
+
+
+---
+
+D1 databases
+============
+
+
+
+---
+
+Durable Objects
+===============
+
+
+
+---
+
+Environment variables
+=====================
+
+
+
+---
+
+Hyperdrive
+==========
+
+
+
+---
+
+KV namespaces
+=============
+
+
+
+---
+
+Queues Producers
+================
+
+
+
+---
+
+R2 buckets
+==========
+
+
+
+---
+
+Vectorize indexes
+=================
+
+
+
+---
+
+Service bindings
+================
+
+
+
+---
+
+Analytics Engine Datasets
+=========================
+
+
+
+---
+
+Workers AI
+==========
+
+
+
+---
+
+Local development settings
+==========================
+
+
+
+---
+
+Source of truth
+===============
+
+
+
+---
+
+On this page
+
+Overview
+Writing a Workers function
+Deploying a Workers function in the dashboard
+Deploying a Workers function using the CLI
+
+---
+
+Writing a Workers function
+==========================
+
+
+
+---
+
+Deploying a Workers function in the dashboard
+=============================================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add custom HTTP headers
+
+
+
+---
+
+Deploying a Workers function using the CLI
+==========================================
+
+
+
+---
+
+Writing a Workers function
+
+
+
+---
+
+Deploying a Workers function in the dashboard
+
+
+
+---
+
+Deploying a Workers function using the CLI
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up
+Publish your changes
+
+---
+
+Set build commands per branch
+=============================
+
+Last reviewed:
+almost 3 years ago
+
+---
+
+Set up
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Publish your changes
+====================
+
+
+
+---
+
+Set build commands per branch
+
+Last reviewed:
+almost 3 years ago
+
+---
+
+Set up
+
+
+
+---
+
+Publish your changes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a custom domain to a branch
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Overview
+Prerequisites
+Setup
+Export your WordPress site
+Deploy your WordPress site with Pages
+Limitations
+Conclusion
+
+---
+
+Tags
+====
+
+WordPress
+
+---
+
+Deploy a static WordPress site
+==============================
+
+Last reviewed:
+about 2 years ago
+
+---
+
+Tags
+
+WordPress
+
+---
+
+Overview
+========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy a static WordPress site
+
+Last reviewed:
+about 2 years ago
+
+---
+
+Prerequisites
+=============
+
+
+
+---
+
+Overview
+
+
+
+---
+
+Setup
+=====
+
+
+
+---
+
+Export your WordPress site
+==========================
+
+
+
+---
+
+Prerequisites
+
+
+
+---
+
+Deploy your WordPress site with Pages
+=====================================
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Limitations
+===========
+
+
+
+---
+
+Conclusion
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable
+======
+
+
+
+---
+
+On this page
+
+Overview
+Enable
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Zaraz
+
+
+
+---
+
+Enable
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Registry Access Token
+Private modules on the npm registry
+Custom registry endpoints
+Managing multiple environments
+
+---
+
+Registry Access Token
+=====================
+
+
+
+---
+
+Private modules on the npm registry
+===================================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Custom registry endpoints
+=========================
+
+
+
+---
+
+Install private packages
+
+
+
+---
+
+Managing multiple environments
+==============================
+
+
+
+---
+
+Registry Access Token
+
+
+
+---
+
+Private modules on the npm registry
+
+
+
+---
+
+Custom registry endpoints
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Installing Cloudflare Tunnel
+============================
+
+
+
+---
+
+On this page
+
+Overview
+Installing Cloudflare Tunnel
+Run a local service
+Start a Cloudflare Tunnel
+Next Steps
+
+---
+
+Run a local service
+===================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Preview Local Projects with Cloudflare Tunnel
+
+
+
+---
+
+Start a Cloudflare Tunnel
+=========================
+
+
+
+---
+
+Installing Cloudflare Tunnel
+
+
+
+---
+
+Run a local service
+
+
+
+---
+
+Start a Cloudflare Tunnel
+
+
+
+---
+
+Next Steps
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Setup
+Related resources
+
+---
+
+Setup
+=====
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirecting *.pages.dev to a Custom Domain
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy with Wrangler
+====================
+
+
+
+---
+
+On this page
+
+Overview
+Deploy with Wrangler
+Get credentials from Cloudflare
+Generate an API Token
+Get project account ID
+Use GitHub Actions
+Add Cloudflare credentials to GitHub secrets
+Set up a workflow
+Using CircleCI for CI/CD
+Add Cloudflare credentials to CircleCI
+Set up a workflow
+Travis CI for CI/CD
+Add Cloudflare credentials to TravisCI
+Setup
+
+---
+
+Get credentials from Cloudflare
+===============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Generate an API Token
+=====================
+
+
+
+---
+
+Use Direct Upload with continuous integration
+
+
+
+---
+
+Deploy with Wrangler
+
+
+
+---
+
+Get project account ID
+======================
+
+
+
+---
+
+Get credentials from Cloudflare
+
+
+
+---
+
+Set up a workflow
+=================
+
+
+
+---
+
+Use GitHub Actions
+
+
+
+---
+
+Using CircleCI for CI/CD
+========================
+
+
+
+---
+
+Add Cloudflare credentials to CircleCI
+======================================
+
+
+
+---
+
+Using CircleCI for CI/CD
+
+
+
+---
+
+Set up a workflow
+=================
+
+
+
+---
+
+Travis CI for CI/CD
+
+
+
+---
+
+Travis CI for CI/CD
+===================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add Cloudflare credentials to TravisCI
+======================================
+
+
+
+---
+
+Setup
+=====
+
+
+
+---
+
+On this page
+
+Overview
+Overview
+Set up your Pages Function
+Add middleware logic
+Set up conditional logic
+Deploy to Cloudflare Pages
+
+---
+
+Overview
+========
+
+
+
+---
+
+Set up your Pages Function
+==========================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add middleware logic
+====================
+
+
+
+---
+
+Use Pages Functions for A/B testing
+
+
+
+---
+
+Overview
+
+
+
+---
+
+Set up conditional logic
+========================
+
+
+
+---
+
+Deploy to Cloudflare Pages
+==========================
+
+
+
+---
+
+Set up your Pages Function
+
+
+
+---
+
+Add middleware logic
+
+
+
+---
+
+Set up conditional logic
+
+
+
+---
+
+Deploy to Cloudflare Pages
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable on Pages project
+=======================
+
+
+
+---
+
+On this page
+
+Overview
+Enable on Pages project
+View metrics
+Troubleshooting
+
+---
+
+View metrics
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Web Analytics
+
+
+
+---
+
+Troubleshooting
+===============
+
+
+
+---
+
+Enable on Pages project
+
+
+
+---
+
+View metrics
+
+
+
+---
+
+Troubleshooting
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Setup
+Related resources
+
+---
+
+Setup
+=====
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirecting www to domain apex
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+2025-04-18
+==========
+
+
+
+---
+
+On this page
+
+Overview
+2025-04-18
+2025-02-26
+2024-12-19
+2024-10-24
+2023-09-13
+2023-08-23
+2023-08-01
+2023-07-11
+2023-07-10
+2023-05-19
+2023-05-17
+2023-05-16
+2023-03-23
+2023-03-20
+2023-02-14
+2023-01-05
+2022-12-15
+2022-12-01
+2022-11-19
+2022-11-17
+2022-11-15
+2022-11-03
+2022-10-05
+2022-09-12
+2022-09-08
+2022-08-25
+2022-08-08
+2022-07-05
+2022-06-13
+2022-06-08
+
+---
+
+2025-02-26
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+2024-12-19
+==========
+
+
+
+---
+
+Changelog
+
+
+
+---
+
+2024-10-24
+==========
+
+
+
+---
+
+2025-04-18
+
+
+
+---
+
+2023-09-13
+==========
+
+
+
+---
+
+2025-02-26
+
+
+
+---
+
+2023-08-23
+==========
+
+
+
+---
+
+2024-12-19
+
+
+
+---
+
+2023-08-01
+==========
+
+
+
+---
+
+2024-10-24
+
+
+
+---
+
+2023-07-11
+==========
+
+
+
+---
+
+2023-09-13
+
+
+
+---
+
+2023-07-10
+==========
+
+
+
+---
+
+2023-08-23
+
+
+
+---
+
+2023-05-19
+==========
+
+
+
+---
+
+2023-08-01
+
+
+
+---
+
+2023-05-17
+==========
+
+
+
+---
+
+2023-07-11
+
+
+
+---
+
+2023-05-16
+==========
+
+
+
+---
+
+2023-07-10
+
+
+
+---
+
+2023-03-23
+==========
+
+
+
+---
+
+2023-05-19
+
+
+
+---
+
+2023-03-20
+==========
+
+
+
+---
+
+2023-05-17
+
+
+
+---
+
+2023-02-14
+==========
+
+
+
+---
+
+2023-05-16
+
+
+
+---
+
+2023-01-05
+==========
+
+
+
+---
+
+2023-03-23
+
+
+
+---
+
+2022-12-15
+==========
+
+
+
+---
+
+2023-03-20
+
+
+
+---
+
+2022-12-01
+==========
+
+
+
+---
+
+2023-02-14
+
+
+
+---
+
+2022-11-19
+==========
+
+
+
+---
+
+2023-01-05
+
+
+
+---
+
+2022-11-17
+==========
+
+
+
+---
+
+2022-12-15
+
+
+
+---
+
+2022-11-15
+==========
+
+
+
+---
+
+2022-12-01
+
+
+
+---
+
+2022-11-03
+==========
+
+
+
+---
+
+2022-11-19
+
+
+
+---
+
+2022-10-05
+==========
+
+
+
+---
+
+2022-11-17
+
+
+
+---
+
+2022-09-12
+==========
+
+
+
+---
+
+2022-11-15
+
+
+
+---
+
+2022-09-08
+==========
+
+
+
+---
+
+2022-11-03
+
+
+
+---
+
+2022-08-25
+==========
+
+
+
+---
+
+2022-10-05
+
+
+
+---
+
+2022-08-08
+==========
+
+
+
+---
+
+2022-09-12
+
+
+
+---
+
+2022-07-05
+==========
+
+
+
+---
+
+2022-09-08
+
+
+
+---
+
+2022-06-13
+==========
+
+
+
+---
+
+2022-08-25
+
+
+
+---
+
+2022-06-08
+==========
+
+
+
+---
+
+2022-08-08
+
+
+
+---
+
+2022-07-05
+
+
+
+---
+
+2022-06-13
+
+
+
+---
+
+2022-06-08
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Builds and deployment
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Builds and deployment
+Git configuration
+Build configuration
+Custom Domains
+Pages Functions
+Enable Access on your *.pages.dev domain
+Delete a project with a high number of deployments
+Use Pages as Origin in Cloudflare Load Balancer
+
+---
+
+Git configuration
+=================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build configuration
+===================
+
+
+
+---
+
+Known issues
+
+
+
+---
+
+Builds and deployment
+
+
+
+---
+
+Custom Domains
+==============
+
+
+
+---
+
+Git configuration
+
+
+
+---
+
+Pages Functions
+===============
+
+
+
+---
+
+Build configuration
+
+
+
+---
+
+Enable Access on your*.pages.devdomain
+======================================
+
+
+
+---
+
+Custom Domains
+
+
+
+---
+
+Delete a project with a high number of deployments
+==================================================
+
+
+
+---
+
+Pages Functions
+
+
+
+---
+
+Use Pages as Origin in Cloudflare Load Balancer
+===============================================
+
+
+
+---
+
+Enable Access on your*.pages.devdomain
+
+
+
+---
+
+Delete a project with a high number of deployments
+
+
+
+---
+
+Use Pages as Origin in Cloudflare Load Balancer
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Builds
+======
+
+
+
+---
+
+On this page
+
+Overview
+Builds
+Custom domains
+Files
+File size
+Headers
+Preview deployments
+Redirects
+Users
+Projects
+
+---
+
+Custom domains
+==============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Files
+=====
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Builds
+
+
+
+---
+
+File size
+=========
+
+
+
+---
+
+Custom domains
+
+
+
+---
+
+Headers
+=======
+
+
+
+---
+
+Files
+
+
+
+---
+
+Preview deployments
+===================
+
+
+
+---
+
+File size
+
+
+
+---
+
+Redirects
+=========
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Users
+=====
+
+
+
+---
+
+Preview deployments
+
+
+
+---
+
+Projects
+========
+
+
+
+---
+
+Footnotes
+=========
+
+
+
+---
+
+Redirects
+
+
+
+---
+
+Users
+
+
+
+---
+
+Projects
+
+
+
+---
+
+Footnotes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Docs
+====
+
+
+
+---
+
+On this page
+
+Overview
+Docs
+Videos
+
+---
+
+Videos
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Tutorials
+
+
+
+---
+
+Docs
+
+
+
+---
+
+Videos
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Choose a storage product
+========================
+
+
+
+---
+
+On this page
+
+Overview
+Choose a storage product
+SQL database options
+Session storage
+Product overviews
+Workers KV
+R2
+Durable Objects
+D1
+Queues
+Hyperdrive
+Pipelines
+Analytics Engine
+Vectorize
+SQL in Durable Objects vs D1
+
+---
+
+SQL database options
+====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Choose a data or storage product
+
+
+
+---
+
+Session storage
+===============
+
+
+
+---
+
+Choose a storage product
+
+
+
+---
+
+Product overviews
+=================
+
+
+
+---
+
+SQL database options
+
+
+
+---
+
+Workers KV
+==========
+
+
+
+---
+
+Product overviews
+
+
+
+---
+
+R2
+==
+
+
+
+---
+
+Durable Objects
+===============
+
+
+
+---
+
+Pipelines
+
+
+
+---
+
+D1
+==
+
+
+
+---
+
+SQL in Durable Objects vs D1
+
+
+
+---
+
+Queues
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Hyperdrive
+==========
+
+
+
+---
+
+Pipelines
+=========
+
+
+
+---
+
+Analytics Engine
+================
+
+
+
+---
+
+Vectorize
+=========
+
+
+
+---
+
+SQL in Durable Objects vs D1
+============================
+
+
+
+---
+
+Migration
+=========
+
+
+
+---
+
+On this page
+
+Overview
+Migration
+Frameworks
+Project configuration
+Variables, secrets and bindings
+Wrangler commands
+Builds
+Preview environment
+Headers and redirects
+pages.dev
+Custom domains
+Rollout
+Migrate your project using an AI coding assistant
+Compatibility matrix
+
+---
+
+Frameworks
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Migrate from Pages to Workers
+
+
+
+---
+
+Project configuration
+=====================
+
+
+
+---
+
+Migration
+
+
+
+---
+
+Variables, secrets and bindings
+===============================
+
+
+
+---
+
+Migrate your project using an AI coding assistant
+
+
+
+---
+
+Wrangler commands
+=================
+
+
+
+---
+
+Builds
+======
+
+
+
+---
+
+Compatibility matrix
+
+
+
+---
+
+Footnotes
+
+
+
+---
+
+Preview environment
+===================
+
+
+
+---
+
+Headers and redirects
+=====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+pages.dev
+=========
+
+
+
+---
+
+Custom domains
+==============
+
+
+
+---
+
+Rollout
+=======
+
+
+
+---
+
+Migrate your project using an AI coding assistant
+=================================================
+
+
+
+---
+
+Compatibility matrix
+====================
+
+
+
+---
+
+Footnotes
+=========
+
+
+
+---
+
+Features
+========
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Related products
+More resources
+
+---
+
+Pages Functions
+===============
+
+Use Pages Functions to deploy server-side code to enable dynamic functionality without running a dedicated server.
+Use Pages Functions
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Cloudflare Pages
+
+
+
+---
+
+Redirects
+=========
+
+Set up redirects for your Cloudflare Pages project.
+Use Redirects
+Workers
+Cloudflare Workers provides a serverless execution environment that allows you to create new applications or augment existing ones without configuring or maintaining infrastructure.
+R2
+Cloudflare R2 Storage allows developers to store large amounts of unstructured data without the costly egress bandwidth fees associated with typical cloud storage services.
+D1
+D1 is Cloudflare's native serverless database. Create a database by importing data or defining your tables and writing your queries within a Worker or through the API.
+
+---
+
+Features
+
+
+
+---
+
+Related products
+
+
+
+---
+
+More resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+How to use the API
+==================
+
+
+
+---
+
+On this page
+
+Overview
+How to use the API
+Get an API token
+Make requests
+Examples
+Triggering a new build every hour
+Deleting old deployments after a week
+Sharing project information
+Related resources
+
+---
+
+Get an API token
+================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Make requests
+=============
+
+
+
+---
+
+REST API
+
+
+
+---
+
+Examples
+========
+
+
+
+---
+
+How to use the API
+
+
+
+---
+
+Examples
+
+
+
+---
+
+Triggering a new build every hour
+=================================
+
+
+
+---
+
+Deleting old deployments after a week
+=====================================
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Sharing project information
+===========================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Production branch control
+Preview branch control
+Custom preview branch control
+
+---
+
+Production branch control
+=========================
+
+
+
+---
+
+Preview branch control
+======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Branch deployment controls
+
+
+
+---
+
+Custom preview branch control
+=============================
+
+
+
+---
+
+Production branch control
+
+
+
+---
+
+Preview branch control
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+About build cache
+=================
+
+
+
+---
+
+On this page
+
+Overview
+About build cache
+Requirements
+Package managers
+Frameworks
+Limits
+Enable build cache
+Clear build cache
+
+---
+
+Requirements
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build caching
+
+
+
+---
+
+Package managers
+================
+
+
+
+---
+
+About build cache
+
+
+
+---
+
+Frameworks
+==========
+
+
+
+---
+
+Enable build cache
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Clear build cache
+
+
+
+---
+
+Enable build cache
+==================
+
+
+
+---
+
+Clear build cache
+=================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build commands and directories
+==============================
+
+
+
+---
+
+On this page
+
+Overview
+Build commands and directories
+Framework presets
+Environment variables
+
+---
+
+Framework presets
+=================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build configuration
+
+
+
+---
+
+Environment variables
+=====================
+
+
+
+---
+
+Build commands and directories
+
+
+
+---
+
+Framework presets
+
+
+
+---
+
+Environment variables
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Languages and runtime
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Supported languages and tools
+Languages and runtime
+Tools
+Frameworks
+Advanced Settings
+Override default versions
+Skip dependency install
+v3 build system
+v2 to v3 Migration
+Limitations
+Build environment
+
+---
+
+Frameworks
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Advanced Settings
+=================
+
+
+
+---
+
+Build image
+
+
+
+---
+
+Override default versions
+=========================
+
+
+
+---
+
+Supported languages and tools
+
+
+
+---
+
+Advanced Settings
+
+
+
+---
+
+Skip dependency install
+=======================
+
+
+
+---
+
+v3 build system
+===============
+
+
+
+---
+
+Build environment
+
+
+
+---
+
+v2 to v3 Migration
+==================
+
+
+
+---
+
+Limitations
+===========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build environment
+=================
+
+
+
+---
+
+Configure paths
+===============
+
+
+
+---
+
+On this page
+
+Overview
+Configure paths
+Examples
+Example 1
+Example 2
+Example 3
+
+---
+
+Examples
+========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build watch paths
+
+
+
+---
+
+Example 1
+=========
+
+
+
+---
+
+Configure paths
+
+
+
+---
+
+Example 2
+=========
+
+
+
+---
+
+Example 3
+=========
+
+
+
+---
+
+Examples
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a custom domain
+===================
+
+
+
+---
+
+On this page
+
+Overview
+Add a custom domain
+Add a custom apex domain
+Add a custom subdomain
+Delete a custom domain
+Disable access to *.pages.dev subdomain
+Caching
+Known issues
+CAA records
+Change DNS entry away from Pages and then back again
+Relevant resources
+
+---
+
+Add a custom apex domain
+========================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a custom subdomain
+======================
+
+
+
+---
+
+Custom domains
+
+
+
+---
+
+Add a custom domain
+
+
+
+---
+
+Delete a custom domain
+======================
+
+
+
+---
+
+Delete a custom domain
+
+
+
+---
+
+Disable access to*.pages.devsubdomain
+=====================================
+
+
+
+---
+
+Caching
+=======
+
+
+
+---
+
+Disable access to*.pages.devsubdomain
+
+
+
+---
+
+Caching
+
+
+
+---
+
+Known issues
+============
+
+
+
+---
+
+CAA records
+===========
+
+
+
+---
+
+Known issues
+
+
+
+---
+
+Change DNS entry away from Pages and then back again
+====================================================
+
+
+
+---
+
+Relevant resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Check your build log
+====================
+
+
+
+---
+
+On this page
+
+Overview
+Check your build log
+Initializing build environment
+Cloning git repository
+Building application
+Deploying to Cloudflare's global network
+Differences between pages.dev and custom domains
+Domain stuck in verification
+Blocked HTTP validation
+Missing CAA records
+Zone holds
+Resources
+
+---
+
+Initializing build environment
+==============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Cloning git repository
+======================
+
+
+
+---
+
+Debugging Pages
+
+
+
+---
+
+Building application
+====================
+
+
+
+---
+
+Check your build log
+
+
+
+---
+
+Deploying to Cloudflare's global network
+========================================
+
+
+
+---
+
+Differences betweenpages.devand custom domains
+
+
+
+---
+
+Differences betweenpages.devand custom domains
+==============================================
+
+
+
+---
+
+Domain stuck in verification
+
+
+
+---
+
+Domain stuck in verification
+============================
+
+
+
+---
+
+Resources
+
+
+
+---
+
+Blocked HTTP validation
+=======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Missing CAA records
+===================
+
+
+
+---
+
+Zone holds
+==========
+
+
+
+---
+
+On this page
+
+Overview
+Parameters needed
+Using your Deploy Hook
+Security Considerations
+Integrating Deploy Hooks with common CMS platforms
+Contentful
+Ghost
+Sanity
+WordPress
+Strapi
+Storyblok
+
+---
+
+Parameters needed
+=================
+
+
+
+---
+
+Using your Deploy Hook
+======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy Hooks
+
+
+
+---
+
+Security Considerations
+=======================
+
+
+
+---
+
+Integrating Deploy Hooks with common CMS platforms
+==================================================
+
+
+
+---
+
+Parameters needed
+
+
+
+---
+
+Contentful
+==========
+
+
+
+---
+
+Using your Deploy Hook
+
+
+
+---
+
+Ghost
+=====
+
+
+
+---
+
+Security Considerations
+
+
+
+---
+
+Integrating Deploy Hooks with common CMS platforms
+
+
+
+---
+
+Sanity
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+WordPress
+=========
+
+
+
+---
+
+Strapi
+======
+
+
+
+---
+
+Storyblok
+=========
+
+
+
+---
+
+Configure Early Hints
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Configure Early Hints
+1. Configure your _headers file
+2. Automatic Link header generation
+Disable automatic Link header generation Automatic Link header
+
+---
+
+1. Configure your_headersfile
+=============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+2. AutomaticLinkheader generation
+=================================
+
+
+
+---
+
+Early Hints
+
+
+
+---
+
+Configure Early Hints
+
+
+
+---
+
+Disable automaticLinkheader generation AutomaticLinkheader
+==========================================================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a Git integration
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Supported Git providers
+Add a Git integration
+Manage a Git integration
+Disable automatic deployments
+
+---
+
+Manage a Git integration
+========================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Disable automatic deployments
+=============================
+
+
+
+---
+
+Git integration
+
+
+
+---
+
+Supported Git providers
+
+
+
+---
+
+Add a Git integration
+
+
+
+---
+
+Manage a Git integration
+
+
+
+---
+
+Disable automatic deployments
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Features
+========
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Custom branches
+Preview URLs
+Skipping a build via a commit message
+Check runs
+Manage access
+Organizational access
+Remove access
+Reinstall the Cloudflare GitHub app
+
+---
+
+Custom branches
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+GitHub integration
+
+
+
+---
+
+Preview URLs
+============
+
+
+
+---
+
+Features
+
+
+
+---
+
+Skipping a build via a commit message
+=====================================
+
+
+
+---
+
+Check runs
+==========
+
+
+
+---
+
+Manage access
+
+
+
+---
+
+Manage access
+=============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Organizational access
+=====================
+
+
+
+---
+
+Remove access
+=============
+
+
+
+---
+
+Features
+========
+
+
+
+---
+
+On this page
+
+Overview
+Features
+Custom branches
+Skipping a specific build via a commit message
+Check runs and preview URLs
+Manage access
+Organizational access
+Remove access
+Reinstall the Cloudflare GitLab app
+
+---
+
+Custom branches
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+GitLab integration
+
+
+
+---
+
+Skipping a specific build via a commit message
+==============================================
+
+
+
+---
+
+Check runs and preview URLs
+===========================
+
+
+
+---
+
+Features
+
+
+
+---
+
+Manage access
+=============
+
+
+
+---
+
+Organizational access
+=====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Remove access
+=============
+
+
+
+---
+
+Reinstall the Cloudflare GitLab app
+===================================
+
+
+
+---
+
+On this page
+
+Overview
+Project creation
+Deployments
+
+---
+
+Project creation
+================
+
+
+
+---
+
+Deployments
+===========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Troubleshooting builds
+
+
+
+---
+
+Project creation
+
+
+
+---
+
+Deployments
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Custom headers
+==============
+
+
+
+---
+
+On this page
+
+Overview
+Custom headers
+Attach a header
+Detach a header
+Match a path
+
+---
+
+Attach a header
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Detach a header
+===============
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Custom headers
+
+
+
+---
+
+Match a path
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up
+Builds
+Git integration
+GitHub check runs and GitLab commit statuses
+Monorepo management tools:
+Limitations
+
+---
+
+Set up
+======
+
+
+
+---
+
+Builds
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Git integration
+===============
+
+
+
+---
+
+Monorepos
+
+
+
+---
+
+Limitations
+===========
+
+
+
+---
+
+Set up
+
+
+
+---
+
+Builds
+
+
+
+---
+
+Git integration
+
+
+
+---
+
+Monorepo management tools:
+
+
+
+---
+
+Limitations
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Customize preview deployments access
+====================================
+
+
+
+---
+
+On this page
+
+Overview
+Customize preview deployments access
+Preview aliases
+
+---
+
+Preview aliases
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Preview deployments
+
+
+
+---
+
+Customize preview deployments access
+
+
+
+---
+
+Preview aliases
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Structure
+Per line
+Per file
+Advanced redirects
+Redirects and header matching
+Splats
+Placeholders
+Proxying
+Surpass _redirects limits
+Related resources
+
+---
+
+Structure
+=========
+
+
+
+---
+
+Per line
+========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Per file
+========
+
+
+
+---
+
+Redirects
+
+
+
+---
+
+Advanced redirects
+==================
+
+
+
+---
+
+Structure
+
+
+
+---
+
+Advanced redirects
+
+
+
+---
+
+Redirects and header matching
+=============================
+
+
+
+---
+
+Redirects and header matching
+
+
+
+---
+
+Splats
+======
+
+
+
+---
+
+Placeholders
+============
+
+
+
+---
+
+Surpass_redirectslimits
+
+
+
+---
+
+Proxying
+========
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Surpass_redirectslimits
+=======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Related resources
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Rollbacks
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Route matching
+Not Found behavior
+Single-page application (SPA) rendering
+Caching and performance
+Recommendations
+Behavior
+Asset retention
+Headers
+
+---
+
+Route matching
+==============
+
+
+
+---
+
+Not Found behavior
+==================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Serving Pages
+
+
+
+---
+
+Single-page application (SPA) rendering
+=======================================
+
+
+
+---
+
+Caching and performance
+=======================
+
+
+
+---
+
+Route matching
+
+
+
+---
+
+Not Found behavior
+
+
+
+---
+
+Recommendations
+===============
+
+
+
+---
+
+Behavior
+========
+
+
+
+---
+
+Single-page application (SPA) rendering
+
+
+
+---
+
+Asset retention
+===============
+
+
+
+---
+
+Caching and performance
+
+
+
+---
+
+Asset retention
+
+
+
+---
+
+Headers
+=======
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Demos
+=====
+
+
+
+---
+
+On this page
+
+Overview
+Demos
+Reference architectures
+
+---
+
+Reference architectures
+=======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Demos and architectures
+
+
+
+---
+
+Demos
+
+
+
+---
+
+Reference architectures
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Functions
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up a Function
+Migrate from Workers
+Deploy your Function
+
+---
+
+Set up a Function
+=================
+
+
+
+---
+
+Migrate from Workers
+====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Advanced mode
+
+
+
+---
+
+Deploy your Function
+====================
+
+
+
+---
+
+Set up a Function
+
+
+
+---
+
+Migrate from Workers
+
+
+
+---
+
+Deploy your Function
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Methods
+=======
+
+
+
+---
+
+On this page
+
+Overview
+Methods
+onRequests
+env.ASSETS.fetch()
+Types
+EventContext
+EnvWithFetch
+
+---
+
+onRequests
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+API reference
+
+
+
+---
+
+env.ASSETS.fetch()
+==================
+
+
+
+---
+
+Methods
+
+
+
+---
+
+Types
+=====
+
+
+
+---
+
+EventContext
+============
+
+
+
+---
+
+Types
+
+
+
+---
+
+EnvWithFetch
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+KV namespaces
+=============
+
+
+
+---
+
+On this page
+
+Overview
+KV namespaces
+Interact with your KV namespaces locally
+Durable Objects
+Interact with your Durable Object namespaces locally
+R2 buckets
+Interact with your R2 buckets locally
+D1 databases
+Interact with your D1 databases locally
+Vectorize indexes
+Use Vectorize index bindings
+Workers AI
+Use Workers AI bindings
+Interact with your Workers AI binding locally
+Service bindings
+Interact with your Service bindings locally
+Queue Producers
+Interact with your Queue Producer binding locally
+Hyperdrive configs
+Interact with your Hyperdrive binding locally
+Analytics Engine
+Interact with your Analytics Engine binding locally
+Environment variables
+Interact with your environment variables locally
+Secrets
+Local development with secrets
+
+---
+
+Interact with your KV namespaces locally
+========================================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Bindings
+
+
+
+---
+
+Durable Objects
+===============
+
+
+
+---
+
+Interact with your Durable Object namespaces locally
+====================================================
+
+
+
+---
+
+KV namespaces
+
+
+
+---
+
+Durable Objects
+
+
+
+---
+
+R2 buckets
+==========
+
+
+
+---
+
+Interact with your R2 buckets locally
+=====================================
+
+
+
+---
+
+R2 buckets
+
+
+
+---
+
+D1 databases
+============
+
+
+
+---
+
+Interact with your D1 databases locally
+=======================================
+
+
+
+---
+
+Vectorize indexes
+
+
+
+---
+
+Vectorize indexes
+=================
+
+
+
+---
+
+Workers AI
+
+
+
+---
+
+Service bindings
+
+
+
+---
+
+Use Vectorize index bindings
+============================
+
+
+
+---
+
+Queue Producers
+
+
+
+---
+
+Workers AI
+==========
+
+
+
+---
+
+Hyperdrive configs
+
+
+
+---
+
+Use Workers AI bindings
+=======================
+
+
+
+---
+
+Analytics Engine
+
+
+
+---
+
+Interact with your Workers AI binding locally
+=============================================
+
+
+
+---
+
+Environment variables
+
+
+
+---
+
+Service bindings
+================
+
+
+
+---
+
+Interact with your Service bindings locally
+===========================================
+
+
+
+---
+
+Secrets
+
+
+
+---
+
+Queue Producers
+===============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Interact with your Queue Producer binding locally
+=================================================
+
+
+
+---
+
+Hyperdrive configs
+==================
+
+
+
+---
+
+Interact with your Hyperdrive binding locally
+=============================================
+
+
+
+---
+
+Analytics Engine
+================
+
+
+
+---
+
+Interact with your Analytics Engine binding locally
+===================================================
+
+
+
+---
+
+Environment variables
+=====================
+
+
+
+---
+
+Interact with your environment variables locally
+================================================
+
+
+
+---
+
+Secrets
+=======
+
+
+
+---
+
+Local development with secrets
+==============================
+
+
+
+---
+
+Add custom logs
+===============
+
+
+
+---
+
+On this page
+
+Overview
+Add custom logs
+View logs with Wrangler
+View logs in the Cloudflare Dashboard
+Limits
+Sourcemaps
+
+---
+
+View logs with Wrangler
+=======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Debugging and logging
+
+
+
+---
+
+View logs in the Cloudflare Dashboard
+=====================================
+
+
+
+---
+
+Add custom logs
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Sourcemaps
+==========
+
+
+
+---
+
+View logs with Wrangler
+
+
+
+---
+
+View logs in the Cloudflare Dashboard
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Sourcemaps
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Prerequisites
+Create a Function
+Runtime features
+Deploy your Function
+Related resources
+
+---
+
+Prerequisites
+=============
+
+
+
+---
+
+Create a Function
+=================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Get started
+
+
+
+---
+
+Runtime features
+================
+
+
+
+---
+
+Deploy your Function
+====================
+
+
+
+---
+
+Prerequisites
+
+
+
+---
+
+Create a Function
+
+
+
+---
+
+Deploy your Function
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Install Wrangler
+================
+
+
+
+---
+
+On this page
+
+Overview
+Install Wrangler
+Run your Pages project locally
+HTTPS support
+Attach bindings to local development
+Additional Wrangler configuration
+
+---
+
+Run your Pages project locally
+==============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Attach bindings to local development
+====================================
+
+
+
+---
+
+Local development
+
+
+
+---
+
+Additional Wrangler configuration
+=================================
+
+
+
+---
+
+Install Wrangler
+
+
+
+---
+
+Run your Pages project locally
+
+
+
+---
+
+Attach bindings to local development
+
+
+
+---
+
+Additional Wrangler configuration
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Functions metrics
+=================
+
+
+
+---
+
+On this page
+
+Overview
+Functions metrics
+Requests
+Invocation statuses
+CPU time per execution
+Duration per execution
+Metrics retention
+
+---
+
+Requests
+========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Invocation statuses
+===================
+
+
+
+---
+
+Metrics
+
+
+
+---
+
+CPU time per execution
+======================
+
+
+
+---
+
+Functions metrics
+
+
+
+---
+
+Duration per execution
+======================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Metrics retention
+=================
+
+
+
+---
+
+Add middleware
+==============
+
+
+
+---
+
+On this page
+
+Overview
+Add middleware
+Chain middleware
+
+---
+
+Chain middleware
+================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Middleware
+
+
+
+---
+
+Add middleware
+
+
+
+---
+
+Chain middleware
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+ECMAScript Modules
+==================
+
+
+
+---
+
+On this page
+
+Overview
+ECMAScript Modules
+WebAssembly Modules
+Text Modules
+Binary Modules
+
+---
+
+Was this helpful?
+
+
+
+---
+
+WebAssembly Modules
+===================
+
+
+
+---
+
+Module support
+
+
+
+---
+
+Text Modules
+============
+
+
+
+---
+
+Binary Modules
+==============
+
+
+
+---
+
+ECMAScript Modules
+
+
+
+---
+
+WebAssembly Modules
+
+
+
+---
+
+Text Modules
+
+
+
+---
+
+Binary Modules
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Paid Plans
+Static asset requests
+Free Plan
+
+---
+
+Paid Plans
+==========
+
+
+
+---
+
+Static asset requests
+=====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Free Plan
+=========
+
+
+
+---
+
+Pricing
+
+
+
+---
+
+Paid Plans
+
+
+
+---
+
+Free Plan
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Dynamic routes
+==============
+
+
+
+---
+
+On this page
+
+Overview
+Dynamic routes
+Single path segments
+Multipath segments
+Functions invocation routes
+Create a _routes.json file
+Fail open / closed
+Limits
+
+---
+
+Single path segments
+====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Multipath segments
+==================
+
+
+
+---
+
+Routing
+
+
+
+---
+
+Dynamic routes
+
+
+
+---
+
+Functions invocation routes
+===========================
+
+
+
+---
+
+Create a_routes.jsonfile
+========================
+
+
+
+---
+
+Functions invocation routes
+
+
+
+---
+
+Fail open / closed
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Background
+==========
+
+
+
+---
+
+On this page
+
+Overview
+Background
+Enable Smart Placement (beta)
+Enable Smart Placement via the dashboard
+Give feedback on Smart Placement
+
+---
+
+Enable Smart Placement (beta)
+=============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Smart Placement via the dashboard
+========================================
+
+
+
+---
+
+Smart Placement
+
+
+
+---
+
+Background
+
+
+
+---
+
+Give feedback on Smart Placement
+================================
+
+
+
+---
+
+Enable Smart Placement (beta)
+
+
+
+---
+
+Give feedback on Smart Placement
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Source Maps
+Stack traces
+Limits
+Related resources
+
+---
+
+Source Maps
+===========
+
+
+
+---
+
+Stack traces
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Source maps and stack traces
+
+
+
+---
+
+Source Maps
+
+
+
+---
+
+Stack traces
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+TypeScript
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Example Wrangler file
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Example Wrangler file
+Requirements
+V2 build system
+Wrangler
+Migrate from dashboard configuration
+Projects with existing Wrangler file
+Projects without existing Wrangler file
+Handling compatibility dates set to "Latest"
+Differences using a Wrangler configuration file for Pages Functions and Workers
+Configure environments
+Local development
+Production and preview deployments
+Environment-specific overrides
+Inheritable keys
+Non-inheritable keys
+Limits
+Bindings
+D1 databases
+Durable Objects
+Environment variables
+Hyperdrive
+KV namespaces
+Queues Producers
+R2 buckets
+Vectorize indexes
+Service bindings
+Analytics Engine Datasets
+Workers AI
+Local development settings
+Source of truth
+
+---
+
+Requirements
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Configuration
+
+
+
+---
+
+V2 build system
+===============
+
+
+
+---
+
+Example Wrangler file
+
+
+
+---
+
+Wrangler
+========
+
+
+
+---
+
+Migrate from dashboard configuration
+====================================
+
+
+
+---
+
+Requirements
+
+
+
+---
+
+Migrate from dashboard configuration
+
+
+
+---
+
+Projects with existing Wrangler file
+====================================
+
+
+
+---
+
+Differences using a Wrangler configuration file for Pages Functions and Workers
+
+
+
+---
+
+Projects without existing Wrangler file
+=======================================
+
+
+
+---
+
+Configure environments
+
+
+
+---
+
+Handling compatibility dates set to "Latest"
+============================================
+
+
+
+---
+
+Differences using a Wrangler configuration file for Pages Functions and Workers
+===============================================================================
+
+
+
+---
+
+Inheritable keys
+
+
+
+---
+
+Configure environments
+======================
+
+
+
+---
+
+Non-inheritable keys
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Local development
+=================
+
+
+
+---
+
+Bindings
+
+
+
+---
+
+Production and preview deployments
+==================================
+
+
+
+---
+
+Environment-specific overrides
+==============================
+
+
+
+---
+
+Local development settings
+
+
+
+---
+
+Inheritable keys
+================
+
+
+
+---
+
+Source of truth
+
+
+
+---
+
+Non-inheritable keys
+====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Limits
+======
+
+
+
+---
+
+Bindings
+========
+
+
+
+---
+
+D1 databases
+============
+
+
+
+---
+
+Durable Objects
+===============
+
+
+
+---
+
+Environment variables
+=====================
+
+
+
+---
+
+Hyperdrive
+==========
+
+
+
+---
+
+KV namespaces
+=============
+
+
+
+---
+
+Queues Producers
+================
+
+
+
+---
+
+R2 buckets
+==========
+
+
+
+---
+
+Vectorize indexes
+=================
+
+
+
+---
+
+Service bindings
+================
+
+
+
+---
+
+Analytics Engine Datasets
+=========================
+
+
+
+---
+
+Workers AI
+==========
+
+
+
+---
+
+Local development settings
+==========================
+
+
+
+---
+
+Source of truth
+===============
+
+
+
+---
+
+On this page
+
+Overview
+Writing a Workers function
+Deploying a Workers function in the dashboard
+Deploying a Workers function using the CLI
+
+---
+
+Writing a Workers function
+==========================
+
+
+
+---
+
+Deploying a Workers function in the dashboard
+=============================================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add custom HTTP headers
+
+
+
+---
+
+Deploying a Workers function using the CLI
+==========================================
+
+
+
+---
+
+Writing a Workers function
+
+
+
+---
+
+Deploying a Workers function in the dashboard
+
+
+
+---
+
+Deploying a Workers function using the CLI
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Set up
+Publish your changes
+
+---
+
+Set build commands per branch
+=============================
+
+Last reviewed:
+almost 3 years ago
+
+---
+
+Set up
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Publish your changes
+====================
+
+
+
+---
+
+Set build commands per branch
+
+Last reviewed:
+almost 3 years ago
+
+---
+
+Set up
+
+
+
+---
+
+Publish your changes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add a custom domain to a branch
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Overview
+Prerequisites
+Setup
+Export your WordPress site
+Deploy your WordPress site with Pages
+Limitations
+Conclusion
+
+---
+
+Tags
+====
+
+WordPress
+
+---
+
+Deploy a static WordPress site
+==============================
+
+Last reviewed:
+about 2 years ago
+
+---
+
+Tags
+
+WordPress
+
+---
+
+Overview
+========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy a static WordPress site
+
+Last reviewed:
+about 2 years ago
+
+---
+
+Prerequisites
+=============
+
+
+
+---
+
+Overview
+
+
+
+---
+
+Setup
+=====
+
+
+
+---
+
+Export your WordPress site
+==========================
+
+
+
+---
+
+Prerequisites
+
+
+
+---
+
+Deploy your WordPress site with Pages
+=====================================
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Limitations
+===========
+
+
+
+---
+
+Conclusion
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable
+======
+
+
+
+---
+
+On this page
+
+Overview
+Enable
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Zaraz
+
+
+
+---
+
+Enable
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Registry Access Token
+Private modules on the npm registry
+Custom registry endpoints
+Managing multiple environments
+
+---
+
+Registry Access Token
+=====================
+
+
+
+---
+
+Private modules on the npm registry
+===================================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Custom registry endpoints
+=========================
+
+
+
+---
+
+Install private packages
+
+
+
+---
+
+Managing multiple environments
+==============================
+
+
+
+---
+
+Registry Access Token
+
+
+
+---
+
+Private modules on the npm registry
+
+
+
+---
+
+Custom registry endpoints
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Installing Cloudflare Tunnel
+============================
+
+
+
+---
+
+On this page
+
+Overview
+Installing Cloudflare Tunnel
+Run a local service
+Start a Cloudflare Tunnel
+Next Steps
+
+---
+
+Run a local service
+===================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Preview Local Projects with Cloudflare Tunnel
+
+
+
+---
+
+Start a Cloudflare Tunnel
+=========================
+
+
+
+---
+
+Installing Cloudflare Tunnel
+
+
+
+---
+
+Run a local service
+
+
+
+---
+
+Start a Cloudflare Tunnel
+
+
+
+---
+
+Next Steps
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Setup
+Related resources
+
+---
+
+Setup
+=====
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirecting *.pages.dev to a Custom Domain
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Deploy with Wrangler
+====================
+
+
+
+---
+
+On this page
+
+Overview
+Deploy with Wrangler
+Get credentials from Cloudflare
+Generate an API Token
+Get project account ID
+Use GitHub Actions
+Add Cloudflare credentials to GitHub secrets
+Set up a workflow
+Using CircleCI for CI/CD
+Add Cloudflare credentials to CircleCI
+Set up a workflow
+Travis CI for CI/CD
+Add Cloudflare credentials to TravisCI
+Setup
+
+---
+
+Get credentials from Cloudflare
+===============================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Generate an API Token
+=====================
+
+
+
+---
+
+Use Direct Upload with continuous integration
+
+
+
+---
+
+Deploy with Wrangler
+
+
+
+---
+
+Get project account ID
+======================
+
+
+
+---
+
+Get credentials from Cloudflare
+
+
+
+---
+
+Set up a workflow
+=================
+
+
+
+---
+
+Use GitHub Actions
+
+
+
+---
+
+Using CircleCI for CI/CD
+========================
+
+
+
+---
+
+Add Cloudflare credentials to CircleCI
+======================================
+
+
+
+---
+
+Using CircleCI for CI/CD
+
+
+
+---
+
+Set up a workflow
+=================
+
+
+
+---
+
+Travis CI for CI/CD
+
+
+
+---
+
+Travis CI for CI/CD
+===================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add Cloudflare credentials to TravisCI
+======================================
+
+
+
+---
+
+Setup
+=====
+
+
+
+---
+
+On this page
+
+Overview
+Overview
+Set up your Pages Function
+Add middleware logic
+Set up conditional logic
+Deploy to Cloudflare Pages
+
+---
+
+Overview
+========
+
+
+
+---
+
+Set up your Pages Function
+==========================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Add middleware logic
+====================
+
+
+
+---
+
+Use Pages Functions for A/B testing
+
+
+
+---
+
+Overview
+
+
+
+---
+
+Set up conditional logic
+========================
+
+
+
+---
+
+Deploy to Cloudflare Pages
+==========================
+
+
+
+---
+
+Set up your Pages Function
+
+
+
+---
+
+Add middleware logic
+
+
+
+---
+
+Set up conditional logic
+
+
+
+---
+
+Deploy to Cloudflare Pages
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable on Pages project
+=======================
+
+
+
+---
+
+On this page
+
+Overview
+Enable on Pages project
+View metrics
+Troubleshooting
+
+---
+
+View metrics
+============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Enable Web Analytics
+
+
+
+---
+
+Troubleshooting
+===============
+
+
+
+---
+
+Enable on Pages project
+
+
+
+---
+
+View metrics
+
+
+
+---
+
+Troubleshooting
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+On this page
+
+Overview
+Setup
+Related resources
+
+---
+
+Setup
+=====
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Redirecting www to domain apex
+
+
+
+---
+
+Setup
+
+
+
+---
+
+Related resources
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+2025-04-18
+==========
+
+
+
+---
+
+On this page
+
+Overview
+2025-04-18
+2025-02-26
+2024-12-19
+2024-10-24
+2023-09-13
+2023-08-23
+2023-08-01
+2023-07-11
+2023-07-10
+2023-05-19
+2023-05-17
+2023-05-16
+2023-03-23
+2023-03-20
+2023-02-14
+2023-01-05
+2022-12-15
+2022-12-01
+2022-11-19
+2022-11-17
+2022-11-15
+2022-11-03
+2022-10-05
+2022-09-12
+2022-09-08
+2022-08-25
+2022-08-08
+2022-07-05
+2022-06-13
+2022-06-08
+
+---
+
+2025-02-26
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+2024-12-19
+==========
+
+
+
+---
+
+Changelog
+
+
+
+---
+
+2024-10-24
+==========
+
+
+
+---
+
+2025-04-18
+
+
+
+---
+
+2023-09-13
+==========
+
+
+
+---
+
+2025-02-26
+
+
+
+---
+
+2023-08-23
+==========
+
+
+
+---
+
+2024-12-19
+
+
+
+---
+
+2023-08-01
+==========
+
+
+
+---
+
+2024-10-24
+
+
+
+---
+
+2023-07-11
+==========
+
+
+
+---
+
+2023-09-13
+
+
+
+---
+
+2023-07-10
+==========
+
+
+
+---
+
+2023-08-23
+
+
+
+---
+
+2023-05-19
+==========
+
+
+
+---
+
+2023-08-01
+
+
+
+---
+
+2023-05-17
+==========
+
+
+
+---
+
+2023-07-11
+
+
+
+---
+
+2023-05-16
+==========
+
+
+
+---
+
+2023-07-10
+
+
+
+---
+
+2023-03-23
+==========
+
+
+
+---
+
+2023-05-19
+
+
+
+---
+
+2023-03-20
+==========
+
+
+
+---
+
+2023-05-17
+
+
+
+---
+
+2023-02-14
+==========
+
+
+
+---
+
+2023-05-16
+
+
+
+---
+
+2023-01-05
+==========
+
+
+
+---
+
+2023-03-23
+
+
+
+---
+
+2022-12-15
+==========
+
+
+
+---
+
+2023-03-20
+
+
+
+---
+
+2022-12-01
+==========
+
+
+
+---
+
+2023-02-14
+
+
+
+---
+
+2022-11-19
+==========
+
+
+
+---
+
+2023-01-05
+
+
+
+---
+
+2022-11-17
+==========
+
+
+
+---
+
+2022-12-15
+
+
+
+---
+
+2022-11-15
+==========
+
+
+
+---
+
+2022-12-01
+
+
+
+---
+
+2022-11-03
+==========
+
+
+
+---
+
+2022-11-19
+
+
+
+---
+
+2022-10-05
+==========
+
+
+
+---
+
+2022-11-17
+
+
+
+---
+
+2022-09-12
+==========
+
+
+
+---
+
+2022-11-15
+
+
+
+---
+
+2022-09-08
+==========
+
+
+
+---
+
+2022-11-03
+
+
+
+---
+
+2022-08-25
+==========
+
+
+
+---
+
+2022-10-05
+
+
+
+---
+
+2022-08-08
+==========
+
+
+
+---
+
+2022-09-12
+
+
+
+---
+
+2022-07-05
+==========
+
+
+
+---
+
+2022-09-08
+
+
+
+---
+
+2022-06-13
+==========
+
+
+
+---
+
+2022-08-25
+
+
+
+---
+
+2022-06-08
+==========
+
+
+
+---
+
+2022-08-08
+
+
+
+---
+
+2022-07-05
+
+
+
+---
+
+2022-06-13
+
+
+
+---
+
+2022-06-08
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Builds and deployment
+=====================
+
+
+
+---
+
+On this page
+
+Overview
+Builds and deployment
+Git configuration
+Build configuration
+Custom Domains
+Pages Functions
+Enable Access on your *.pages.dev domain
+Delete a project with a high number of deployments
+Use Pages as Origin in Cloudflare Load Balancer
+
+---
+
+Git configuration
+=================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Build configuration
+===================
+
+
+
+---
+
+Known issues
+
+
+
+---
+
+Builds and deployment
+
+
+
+---
+
+Custom Domains
+==============
+
+
+
+---
+
+Git configuration
+
+
+
+---
+
+Pages Functions
+===============
+
+
+
+---
+
+Build configuration
+
+
+
+---
+
+Enable Access on your*.pages.devdomain
+======================================
+
+
+
+---
+
+Custom Domains
+
+
+
+---
+
+Delete a project with a high number of deployments
+==================================================
+
+
+
+---
+
+Pages Functions
+
+
+
+---
+
+Use Pages as Origin in Cloudflare Load Balancer
+===============================================
+
+
+
+---
+
+Enable Access on your*.pages.devdomain
+
+
+
+---
+
+Delete a project with a high number of deployments
+
+
+
+---
+
+Use Pages as Origin in Cloudflare Load Balancer
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Builds
+======
+
+
+
+---
+
+On this page
+
+Overview
+Builds
+Custom domains
+Files
+File size
+Headers
+Preview deployments
+Redirects
+Users
+Projects
+
+---
+
+Custom domains
+==============
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Files
+=====
+
+
+
+---
+
+Limits
+
+
+
+---
+
+Builds
+
+
+
+---
+
+File size
+=========
+
+
+
+---
+
+Custom domains
+
+
+
+---
+
+Headers
+=======
+
+
+
+---
+
+Files
+
+
+
+---
+
+Preview deployments
+===================
+
+
+
+---
+
+File size
+
+
+
+---
+
+Redirects
+=========
+
+
+
+---
+
+Headers
+
+
+
+---
+
+Users
+=====
+
+
+
+---
+
+Preview deployments
+
+
+
+---
+
+Projects
+========
+
+
+
+---
+
+Footnotes
+=========
+
+
+
+---
+
+Redirects
+
+
+
+---
+
+Users
+
+
+
+---
+
+Projects
+
+
+
+---
+
+Footnotes
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Docs
+====
+
+
+
+---
+
+On this page
+
+Overview
+Docs
+Videos
+
+---
+
+Videos
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Tutorials
+
+
+
+---
+
+Docs
+
+
+
+---
+
+Videos
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Choose a storage product
+========================
+
+
+
+---
+
+On this page
+
+Overview
+Choose a storage product
+SQL database options
+Session storage
+Product overviews
+Workers KV
+R2
+Durable Objects
+D1
+Queues
+Hyperdrive
+Pipelines
+Analytics Engine
+Vectorize
+SQL in Durable Objects vs D1
+
+---
+
+SQL database options
+====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Choose a data or storage product
+
+
+
+---
+
+Session storage
+===============
+
+
+
+---
+
+Choose a storage product
+
+
+
+---
+
+Product overviews
+=================
+
+
+
+---
+
+SQL database options
+
+
+
+---
+
+Workers KV
+==========
+
+
+
+---
+
+Product overviews
+
+
+
+---
+
+R2
+==
+
+
+
+---
+
+Durable Objects
+===============
+
+
+
+---
+
+Pipelines
+
+
+
+---
+
+D1
+==
+
+
+
+---
+
+SQL in Durable Objects vs D1
+
+
+
+---
+
+Queues
+======
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Hyperdrive
+==========
+
+
+
+---
+
+Pipelines
+=========
+
+
+
+---
+
+Analytics Engine
+================
+
+
+
+---
+
+Vectorize
+=========
+
+
+
+---
+
+SQL in Durable Objects vs D1
+============================
+
+
+
+---
+
+Migration
+=========
+
+
+
+---
+
+On this page
+
+Overview
+Migration
+Frameworks
+Project configuration
+Variables, secrets and bindings
+Wrangler commands
+Builds
+Preview environment
+Headers and redirects
+pages.dev
+Custom domains
+Rollout
+Migrate your project using an AI coding assistant
+Compatibility matrix
+
+---
+
+Frameworks
+==========
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+Migrate from Pages to Workers
+
+
+
+---
+
+Project configuration
+=====================
+
+
+
+---
+
+Migration
+
+
+
+---
+
+Variables, secrets and bindings
+===============================
+
+
+
+---
+
+Migrate your project using an AI coding assistant
+
+
+
+---
+
+Wrangler commands
+=================
+
+
+
+---
+
+Builds
+======
+
+
+
+---
+
+Compatibility matrix
+
+
+
+---
+
+Footnotes
+
+
+
+---
+
+Preview environment
+===================
+
+
+
+---
+
+Headers and redirects
+=====================
+
+
+
+---
+
+Was this helpful?
+
+
+
+---
+
+pages.dev
+=========
+
+
+
+---
+
+Custom domains
+==============
+
+
+
+---
+
+Rollout
+=======
+
+
+
+---
+
+Migrate your project using an AI coding assistant
+=================================================
+
+
+
+---
+
+Compatibility matrix
+====================
+
+
+
+---
+
+Footnotes
+=========
+

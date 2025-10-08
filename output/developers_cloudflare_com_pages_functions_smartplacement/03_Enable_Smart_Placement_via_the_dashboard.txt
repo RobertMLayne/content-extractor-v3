@@ -1,0 +1,3 @@
+Enable Smart Placement via the dashboard
+========================================
+

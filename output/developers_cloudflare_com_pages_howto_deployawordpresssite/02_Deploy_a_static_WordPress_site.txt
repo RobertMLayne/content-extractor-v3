@@ -1,0 +1,5 @@
+Deploy a static WordPress site
+==============================
+
+Last reviewed:
+about 2 years ago

@@ -1,0 +1,16 @@
+On this page
+
+Overview
+Deploy with Wrangler
+Get credentials from Cloudflare
+Generate an API Token
+Get project account ID
+Use GitHub Actions
+Add Cloudflare credentials to GitHub secrets
+Set up a workflow
+Using CircleCI for CI/CD
+Add Cloudflare credentials to CircleCI
+Set up a workflow
+Travis CI for CI/CD
+Add Cloudflare credentials to TravisCI
+Setup

@@ -1,0 +1,2 @@
+Disable access to*.pages.devsubdomain
+

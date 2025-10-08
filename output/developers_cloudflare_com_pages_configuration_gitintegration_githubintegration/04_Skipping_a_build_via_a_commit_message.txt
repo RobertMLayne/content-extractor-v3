@@ -1,0 +1,3 @@
+Skipping a build via a commit message
+=====================================
+
