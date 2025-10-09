@@ -1,10 +1,3 @@
-{
-  "title": "Tags",
-  "url": "https://developers.cloudflare.com/pages/how-to/deploy-a-wordpress-site",
-  "anchor": "tags",
-  "html": "<div class=\"flex gap-2\"> <a class=\"rounded-sm border border-(--sl-color-hairline) px-3 text-black\" data-tag-serp-link=\"true\" href=\"/search/?tags=WordPress\"> WordPress </a> </div>",
-  "markdown": "[ WordPress ](</search/?tags=WordPress>)",
-  "text": "WordPress",
-  "heading_level": 2,
-  "extracted": "2025-06-18T14:59:23"
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3252b8aaf17673e59ded534dce22913edbb5b5d0a28d7ff42c67e3f5f2d8a03c
+size 474

@@ -1,7 +1,3 @@
-{
-  "title": "On this page",
-  "url": "https://developers.cloudflare.com/pages/how-to/web-analytics",
-  "html": "<ul class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#_top\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Overview</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#enable-on-pages-project\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Enable on Pages project</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#view-metrics\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">View metrics</span> </a> </li><li class=\"astro-g2bywc46\" style=\"--depth: 0;\"> <a class=\"astro-g2bywc46\" href=\"#troubleshooting\" style=\"--depth: 0;\"> <span class=\"astro-g2bywc46\" style=\"--depth: 0;\">Troubleshooting</span> </a> </li> </ul>",
-  "markdown": "* [Overview](#_top)\n* [Enable on Pages project](#enable-on-pages-project)\n* [View metrics](#view-metrics)\n* [Troubleshooting](#troubleshooting)",
-  "text": "Overview\nEnable on Pages project\nView metrics\nTroubleshooting"
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e757806b33e00600ad591ec634e831f9556a9401cce31dc092fe195ca2ccd711
+size 1274

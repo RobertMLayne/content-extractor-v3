@@ -1,10 +1,3 @@
-{
-  "title": "Deploy a static WordPress site",
-  "url": "https://developers.cloudflare.com/pages/how-to/deploy-a-wordpress-site",
-  "anchor": "deploy-a-static-wordpress-site",
-  "html": "<div> <span> <strong>Last reviewed: </strong> about 2 years ago </span> </div>",
-  "markdown": "**Last reviewed:** about 2 years ago",
-  "text": "Last reviewed:\nabout 2 years ago",
-  "heading_level": 1,
-  "extracted": "2025-06-18T14:59:23"
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0db9272acd513eea718ae7598a1c3b14cdacbf2df69d5d62169dc07d1e149051
+size 438
